@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Acme - Analytics Engineer</title><link rel="stylesheet" href="/style.css"><script src="/_range.js"></script></head>
+<body>
+<div class="posting-headline"><h2>Analytics Engineer</h2><div>Remote · Data</div></div>
+<form id="application-form" novalidate data-action="/lever/submit" enctype="multipart/form-data">
+  <h4>Submit your application</h4>
+  <ul>
+    <li class="application-question"><div class="field"><label>Resume/CV ✱</label><input type="file" name="resume" required></div></li>
+    <li class="application-question"><div class="field"><label>Full name ✱</label><input type="text" name="name" required></div></li>
+    <li class="application-question"><div class="field"><label>Email ✱</label><input type="email" name="email" required></div></li>
+    <li class="application-question"><div class="field"><label>Phone</label><input type="text" name="phone"></div></li>
+    <li class="application-question"><div class="field"><label>Current company</label><input type="text" name="org"></div></li>
+  </ul>
+  <h4>Links</h4>
+  <ul>
+    <li class="application-question"><div class="field"><label>LinkedIn URL</label><input type="text" name="urls[LinkedIn]"></div></li>
+    <li class="application-question"><div class="field"><label>GitHub URL</label><input type="text" name="urls[GitHub]"></div></li>
+  </ul>
+  <div class="field application-question"><fieldset><legend>Have you ever been previously employed by Acme? ✱</legend>
+    <label class="choice"><input type="radio" name="cards[c1][field0]" value="No" required> No</label>
+    <label class="choice"><input type="radio" name="cards[c1][field0]" value="Yes - Intern"> Yes - Intern</label>
+    <label class="choice"><input type="radio" name="cards[c1][field0]" value="Yes - Full Time Employment"> Yes - Full Time Employment</label>
+  </fieldset></div>
+  <div class="field application-question"><label>Additional information</label><textarea name="comments"></textarea></div>
+  <div class="field application-question"><fieldset><legend>What best describes your gender?</legend>
+    <label class="choice"><input type="radio" name="surveysResponses[s1][responses][field0]" value="Woman"> Woman</label>
+    <label class="choice"><input type="radio" name="surveysResponses[s1][responses][field0]" value="Man"> Man</label>
+    <label class="choice"><input type="radio" name="surveysResponses[s1][responses][field0]" value="I prefer not to say"> I prefer not to say</label>
+  </fieldset></div>
+  <button type="submit" class="template-btn-submit">Submit application</button>
+</form></body></html>

@@ -1,0 +1,18 @@
+{
+  "input": {
+    "email": {
+      "from": "Acme Careers <no-reply@greenhouse.io>",
+      "to": "owner@example.com",
+      "subject": "Thank you for applying to Acme",
+      "receivedAt": "2026-11-30T05:00:00Z",
+      "bodyText": "Hi,\n\nThank you for your interest in Acme! We have received your application for Senior Data Engineer and our team will review it shortly.\n\nBest,\nAcme Recruiting"
+    },
+    "context": "## Roles being pursued\n- Acme: Senior Data Engineer\n- Globex: Analytics Engineer\n- Initech: Data Platform Engineer\n## Watched companies\n- Acme\n- Globex\n- Initech"
+  },
+  "expect": {
+    "category": "application_confirmation",
+    "entity": {
+      "company": "Acme"
+    }
+  }
+}

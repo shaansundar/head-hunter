@@ -1,0 +1,16 @@
+{
+  "input": {
+    "email": {
+      "from": "Dana Smith <dana@initech.io>",
+      "to": "owner@example.com",
+      "subject": "Re: Data Platform Engineer",
+      "receivedAt": "2026-11-30T05:00:00Z",
+      "bodyText": "Hi, thanks for your note. Unfortunately that role has already been filled, and please remove me from your follow-ups."
+    },
+    "context": "## Roles being pursued\n- Acme: Senior Data Engineer\n- Globex: Analytics Engineer\n- Initech: Data Platform Engineer\n## Watched companies\n- Acme\n- Globex\n- Initech"
+  },
+  "expect": {
+    "category": "reply_negative",
+    "doNotContact": true
+  }
+}

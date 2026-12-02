@@ -1,0 +1,48 @@
+{
+  "name": "headhunter",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@12.6.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "turbo run dev --filter=@hh/web --filter=@hh/worker",
+    "dev:web": "pnpm --filter @hh/web dev",
+    "dev:worker": "pnpm --filter @hh/worker dev",
+    "build": "turbo run build",
+    "start": "turbo run start --filter=@hh/web --filter=@hh/worker",
+    "typecheck": "turbo run typecheck",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "pnpm typecheck && pnpm lint && pnpm test",
+    "e2e": "playwright test",
+    "eval": "tsx scripts/eval.ts",
+    "hh": "tsx apps/cli/src/main.ts",
+    "db:up": "./scripts/db-up.sh",
+    "db:down": "./scripts/compose.sh stop postgres",
+    "db:generate": "pnpm --filter @hh/db generate",
+    "db:migrate": "pnpm --filter @hh/db migrate",
+    "db:studio": "pnpm --filter @hh/db studio",
+    "range": "tsx scripts/practice-range.ts",
+    "secrets:scan": "tsx scripts/secret-scan.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "@playwright/test": "1.65.1",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.15",
+    "turbo": "^2.11.13",
+    "typescript": "6.0.3",
+    "vitest": "^5.1.2",
+    "@hh/agents": "workspace:*",
+    "@hh/db": "workspace:*",
+    "@hh/llm": "workspace:*",
+    "@hh/core": "workspace:*",
+    "@hh/resume": "workspace:*",
+    "@hh/browser": "workspace:*"
+  }
+}

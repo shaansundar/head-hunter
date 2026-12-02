@@ -1,0 +1,1337 @@
+{
+  "list": {
+    "total": 312,
+    "jobPostings": [
+      {
+        "title": "Associate General Counsel",
+        "externalPath": "/job/USA-AZ-Scottsdale/Associate-General-Counsel_JR-0109272",
+        "locationsText": "8 Locations",
+        "postedOn": "Posted Today",
+        "remoteType": "Flex",
+        "bulletFields": [
+          "JR-0109272"
+        ]
+      },
+      {
+        "title": "Senior Payroll and Absence Enterprise Applications Analyst",
+        "externalPath": "/job/USA-CA-Pleasanton/Senior-Payroll-and-Absence-Enterprise-Applications-Analyst_JR-0110177",
+        "locationsText": "2 Locations",
+        "postedOn": "Posted Today",
+        "remoteType": "Flex",
+        "bulletFields": [
+          "JR-0110177"
+        ]
+      },
+      {
+        "title": "Sr. Machine Learning Engineer",
+        "externalPath": "/job/USA-CO-Boulder/Sr-Machine-Learning-Engineer_JR-0110288",
+        "locationsText": "2 Locations",
+        "postedOn": "Posted Today",
+        "remoteType": "Flex",
+        "bulletFields": [
+          "JR-0110288"
+        ]
+      }
+    ],
+    "facets": [
+      {
+        "facetParameter": "remoteType",
+        "descriptor": "Remote Type",
+        "values": [
+          {
+            "descriptor": "Flex",
+            "id": "bf0480ca9d751000ea15bc9c334b0001",
+            "count": 278
+          },
+          {
+            "descriptor": "Remote",
+            "id": "bf0480ca9d751000ea15bc9c334b0000",
+            "count": 17
+          },
+          {
+            "descriptor": "Onsite",
+            "id": "bf0480ca9d751000ea15bc0178070000",
+            "count": 17
+          }
+        ]
+      },
+      {
+        "facetParameter": "Location_Country",
+        "descriptor": "Country / Territory",
+        "values": [
+          {
+            "descriptor": "United States of America",
+            "id": "bc33aa3152ec42d4995f4791a106ed09",
+            "count": 153
+          },
+          {
+            "descriptor": "Ireland",
+            "id": "04a05835925f45b3a59406a2a6b72c8a",
+            "count": 29
+          },
+          {
+            "descriptor": "Canada",
+            "id": "a30a87ed25634629aa6c3958aa2b91ea",
+            "count": 27
+          },
+          {
+            "descriptor": "India",
+            "id": "c4f78be1a8f14da0ab49ce1162348a5e",
+            "count": 16
+          },
+          {
+            "descriptor": "United Kingdom",
+            "id": "29247e57dbaf46fb855b224e03170bc7",
+            "count": 15
+          },
+          {
+            "descriptor": "Japan",
+            "id": "8b705da2becf43cfaccc091da0988ab2",
+            "count": 11
+          },
+          {
+            "descriptor": "Germany",
+            "id": "dcc5b7608d8644b3a93716604e78e995",
+            "count": 9
+          },
+          {
+            "descriptor": "Poland",
+            "id": "131d5ac7e3ee4d7b962bdc96e498e412",
+            "count": 8
+          },
+          {
+            "descriptor": "Singapore",
+            "id": "80938777cac5440fab50d729f9634969",
+            "count": 7
+          },
+          {
+            "descriptor": "Australia",
+            "id": "d903bb3fedad45039383f6de334ad4db",
+            "count": 6
+          },
+          {
+            "descriptor": "Sweden",
+            "id": "6a800a4736884df5826858d435650f45",
+            "count": 6
+          },
+          {
+            "descriptor": "New Zealand",
+            "id": "55273a1b49934d97ae15342ef51f6b95",
+            "count": 6
+          },
+          {
+            "descriptor": "Vietnam",
+            "id": "db69e8c8446c11de98360015c5e6daf6",
+            "count": 5
+          },
+          {
+            "descriptor": "Israel",
+            "id": "084562884af243748dad7c84c304d89a",
+            "count": 4
+          },
+          {
+            "descriptor": "Costa Rica",
+            "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+            "count": 3
+          },
+          {
+            "descriptor": "Netherlands",
+            "id": "9696868b09c64d52a62ee13b052383cc",
+            "count": 3
+          },
+          {
+            "descriptor": "Italy",
+            "id": "8cd04a563fd94da7b06857a79faaf815",
+            "count": 3
+          },
+          {
+            "descriptor": "Switzerland",
+            "id": "187134fccb084a0ea9b4b95f23890dbe",
+            "count": 2
+          },
+          {
+            "descriptor": "Spain",
+            "id": "bd34c524a6a04ae6915f5d96fa086199",
+            "count": 2
+          },
+          {
+            "descriptor": "France",
+            "id": "54c5b6971ffb4bf0b116fe7651ec789a",
+            "count": 2
+          },
+          {
+            "descriptor": "Malaysia",
+            "id": "972dc4ba8d454bc0b893ff84b1529077",
+            "count": 2
+          },
+          {
+            "descriptor": "Norway",
+            "id": "d07f8ca8625e4345b98a91d0558b872a",
+            "count": 1
+          },
+          {
+            "descriptor": "Czechia",
+            "id": "fc078443155c4ad294201ecf5a61a499",
+            "count": 1
+          },
+          {
+            "descriptor": "Denmark",
+            "id": "49ab063f422741e2aef271de00efeac8",
+            "count": 1
+          },
+          {
+            "descriptor": "Finland",
+            "id": "0afb2fa656da42e8bfb6d47bd24a26fa",
+            "count": 1
+          },
+          {
+            "descriptor": "Hong Kong",
+            "id": "d4afdeb461d446e4babd204bd102dba8",
+            "count": 1
+          },
+          {
+            "descriptor": "Korea, Republic of",
+            "id": "7a5a2aadf9d34086a2bfbfd408bc28da",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "facetParameter": "jobFamilyGroup",
+        "descriptor": "Job Category",
+        "values": [
+          {
+            "descriptor": "Product Development and Engineering",
+            "id": "8c5ce7a1cffb43e0a819c249a49fcb00",
+            "count": 98
+          },
+          {
+            "descriptor": "Field Sales",
+            "id": "062b0d5da46f4ad0a5c33d0bf35ea82b",
+            "count": 80
+          },
+          {
+            "descriptor": "Professional Services",
+            "id": "77a05bb4c4cf4a52811b27be551acc05",
+            "count": 30
+          },
+          {
+            "descriptor": "Product Strategy and Management",
+            "id": "3745527d2b3049a889f9cec4740ae41c",
+            "count": 22
+          },
+          {
+            "descriptor": "Information Systems",
+            "id": "11d42f4a487c46b9b29ab3e087c2f5ca",
+            "count": 17
+          },
+          {
+            "descriptor": "GTM Operations",
+            "id": "51281242d6d541cd9e3635d18e5fb13a",
+            "count": 13
+          },
+          {
+            "descriptor": "Project / Program Management and Business Operations",
+            "id": "e1c657855a9e42798530eb3c563d7ff6",
+            "count": 10
+          },
+          {
+            "descriptor": "Field Services",
+            "id": "911b0b05a21601a053956c8f020a7e75",
+            "count": 8
+          },
+          {
+            "descriptor": "Data Science, Business Intelligence and Analytics",
+            "id": "4b2f970c50930155b9985193020a0c72",
+            "count": 7
+          },
+          {
+            "descriptor": "Engineering Operations and Services",
+            "id": "a88cba90a00841e0b750341c541b9d56",
+            "count": 7
+          },
+          {
+            "descriptor": "Finance",
+            "id": "acecdfaf8f80489d9f68b239037085d9",
+            "count": 5
+          },
+          {
+            "descriptor": "Business Development / Alliances",
+            "id": "931e1dc7606f102c5d87ab30733414af",
+            "count": 4
+          },
+          {
+            "descriptor": "Customer Support",
+            "id": "1b6c9bcfb6e0472c89d87ac2cb99207b",
+            "count": 4
+          },
+          {
+            "descriptor": "University",
+            "id": "dd63f176157f01fa53c5becefe680ce3",
+            "count": 2
+          },
+          {
+            "descriptor": "Human Resources",
+            "id": "6d362dfe61a34bc39a2cc1327c984649",
+            "count": 1
+          },
+          {
+            "descriptor": "Training and Education",
+            "id": "a7a82858f03f4562b76180b2367d56bd",
+            "count": 1
+          },
+          {
+            "descriptor": "Real Estate and Facilities",
+            "id": "38d610ba52a54adfaf2351ffacf23a00",
+            "count": 1
+          },
+          {
+            "descriptor": "Marketing",
+            "id": "4b483fd6c77749ce8e175a276724561a",
+            "count": 1
+          },
+          {
+            "descriptor": "Legal and Compliance",
+            "id": "2dc0339bb38845849409e56c541f4d35",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "facetParameter": "Location_Region_State_Province",
+        "descriptor": "State",
+        "values": [
+          {
+            "descriptor": "California",
+            "id": "ec3d210e4240442e99a28fa70419aec5",
+            "count": 91
+          },
+          {
+            "descriptor": "Georgia",
+            "id": "dec8eabbb13d45bdb159b8e25d896110",
+            "count": 41
+          },
+          {
+            "descriptor": "Virginia",
+            "id": "e0889a76c58d4fff9b54b80dadc49000",
+            "count": 38
+          },
+          {
+            "descriptor": "Colorado",
+            "id": "a83d6eabae3b49718c4ce09eeb66fd0b",
+            "count": 23
+          },
+          {
+            "descriptor": "British Columbia",
+            "id": "cb76ca97a13347548a188f23caa96b17",
+            "count": 21
+          },
+          {
+            "descriptor": "Illinois",
+            "id": "d8bb292ed9fe44a2899a990ad569538c",
+            "count": 19
+          },
+          {
+            "descriptor": "New York",
+            "id": "9819bf0148e54f89adb255aa7bead635",
+            "count": 18
+          },
+          {
+            "descriptor": "Mahārāshtra",
+            "id": "a3c37012f51642f4a7b3dafc8ac37801",
+            "count": 16
+          },
+          {
+            "descriptor": "Massachusetts",
+            "id": "c66d738416b74fb180376cf59cc7ec8f",
+            "count": 15
+          },
+          {
+            "descriptor": "Utah",
+            "id": "9bf006cfb5a44c51b84138e1a0e7d805",
+            "count": 14
+          },
+          {
+            "descriptor": "Texas",
+            "id": "fc77e3a1ab36487f9646d14f7242dd77",
+            "count": 11
+          },
+          {
+            "descriptor": "Minnesota",
+            "id": "02f3984b69ba450080e456fe733f6741",
+            "count": 9
+          },
+          {
+            "descriptor": "Tokyo",
+            "id": "6534030e79d54ac897646438ed66ac9a",
+            "count": 9
+          },
+          {
+            "descriptor": "Ontario",
+            "id": "218a720b28a74c67b5c6d42c00bdadfa",
+            "count": 9
+          },
+          {
+            "descriptor": "Washington",
+            "id": "de9b48948ef8421db97ddf4ea206e931",
+            "count": 7
+          },
+          {
+            "descriptor": "Stockholm County",
+            "id": "e6ba1942c53645958c2958bbd17e1d1d",
+            "count": 5
+          },
+          {
+            "descriptor": "Đà Nẵng",
+            "id": "6e1515dce0d8478a801e23a5e7d7e93d",
+            "count": 5
+          },
+          {
+            "descriptor": "Victoria",
+            "id": "ab28d9dc175e444fa11c7c0f28f52e2c",
+            "count": 5
+          },
+          {
+            "descriptor": "New South Wales",
+            "id": "c7cff0e46d864ae49ef40b4ba71e7e5c",
+            "count": 5
+          },
+          {
+            "descriptor": "Oregon",
+            "id": "6fcc4198762c4a7c807486c849fe94dd",
+            "count": 3
+          },
+          {
+            "descriptor": "Ohio",
+            "id": "41493c81d9214eb190fd14067c7d974d",
+            "count": 3
+          },
+          {
+            "descriptor": "Heredia",
+            "id": "13f1450c04904e9f9bbc7e10a10aacd6",
+            "count": 3
+          },
+          {
+            "descriptor": "Milano",
+            "id": "15666db5b54343c1ac41344d81e951eb",
+            "count": 3
+          },
+          {
+            "descriptor": "Osaka",
+            "id": "90d84369498c480895f7c7f495000381",
+            "count": 2
+          },
+          {
+            "descriptor": "North Carolina",
+            "id": "1486a0a4a8464c3b9ec482d4038deb99",
+            "count": 2
+          },
+          {
+            "descriptor": "Wilayah Persekutuan Kuala Lumpur",
+            "id": "d05fe10b38264230958a4167487a6d60",
+            "count": 2
+          },
+          {
+            "descriptor": "Florida",
+            "id": "9c1a239b35bd4598856e5393b249b8a1",
+            "count": 2
+          },
+          {
+            "descriptor": "Arizona",
+            "id": "c7b20b0d4bc04711a00900569e9afabd",
+            "count": 2
+          },
+          {
+            "descriptor": "Karnātaka",
+            "id": "701eb5584934425d930bc84b9e8b04eb",
+            "count": 1
+          },
+          {
+            "descriptor": "Delhi",
+            "id": "a1dd3300691e478c83f6632acd616705",
+            "count": 1
+          },
+          {
+            "descriptor": "Wyoming",
+            "id": "0022bee925f740b0a078f707a1868642",
+            "count": 1
+          },
+          {
+            "descriptor": "Tennessee",
+            "id": "00044a0287144032bca6973ac0eedb3e",
+            "count": 1
+          },
+          {
+            "descriptor": "Nevada",
+            "id": "33e7c3874e0e4d28a8047926aa4a1d21",
+            "count": 1
+          },
+          {
+            "descriptor": "New Mexico",
+            "id": "32c182efea294964a9000772bc740672",
+            "count": 1
+          },
+          {
+            "descriptor": "Missouri",
+            "id": "790e3c3ddfaa4123905237a05f1df9e9",
+            "count": 1
+          },
+          {
+            "descriptor": "Maryland",
+            "id": "586509e6daa741808206b095fee97e8f",
+            "count": 1
+          },
+          {
+            "descriptor": "Kansas",
+            "id": "975ef5fd66c048909a4d64b64b762836",
+            "count": 1
+          },
+          {
+            "descriptor": "Idaho",
+            "id": "b1c017b8f6294b0e82773aaca1dce33e",
+            "count": 1
+          },
+          {
+            "descriptor": "Arkansas",
+            "id": "cea6c5355e1b4983b5fd0640310385b5",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "facetParameter": "timeType",
+        "descriptor": "Time Type",
+        "values": [
+          {
+            "descriptor": "Full Time",
+            "id": "f6404bba2875449e95d59087966ee190",
+            "count": 312
+          }
+        ]
+      },
+      {
+        "facetParameter": "locationMainGroup",
+        "values": [
+          {
+            "facetParameter": "locations",
+            "descriptor": "Locations",
+            "values": [
+              {
+                "descriptor": "Australia, NSW, North Sydney",
+                "id": "cd25b32466bf4d9cb69fae6bf773a59b",
+                "count": 5
+              },
+              {
+                "descriptor": "Australia, VIC, Melbourne",
+                "id": "a9fbad9e072a10301234f9571314aa9c",
+                "count": 5
+              },
+              {
+                "descriptor": "Canada, BC, Vancouver",
+                "id": "2dbd309d3ef64fffb7131f8b596a774a",
+                "count": 21
+              },
+              {
+                "descriptor": "Canada, ON, Toronto",
+                "id": "c28a9b0ba3cb456faa63d06f7b348b9a",
+                "count": 9
+              },
+              {
+                "descriptor": "CHE, Remote",
+                "id": "3ab10dbed327011d15acac6e3a550000",
+                "count": 1
+              },
+              {
+                "descriptor": "Costa Rica",
+                "id": "456bfbd0d1aa100170d2004aa5180000",
+                "count": 3
+              },
+              {
+                "descriptor": "Czech Republic, Prague",
+                "id": "872fcf057c69018160fd33bbaf192745",
+                "count": 1
+              },
+              {
+                "descriptor": "DC.Dublin3",
+                "id": "320f688f8306102668e41285d6f6b8bc",
+                "count": 1
+              },
+              {
+                "descriptor": "Denmark, Copenhagen",
+                "id": "0b3f32fed2b9010b58bf6c22d40d55cc",
+                "count": 1
+              },
+              {
+                "descriptor": "DEU, Remote",
+                "id": "4d3a30f878c5011d15d4af2b41ad0000",
+                "count": 3
+              },
+              {
+                "descriptor": "Finland, Helsinki",
+                "id": "b34f147e653701f57d6010efa49b0551",
+                "count": 1
+              },
+              {
+                "descriptor": "FRA, Remote",
+                "id": "4e31200cd95b011d159832e1a8f90000",
+                "count": 1
+              },
+              {
+                "descriptor": "France, Paris",
+                "id": "5f1483baa5e24931b2ca8238881ff71a",
+                "count": 2
+              },
+              {
+                "descriptor": "GBR, Remote",
+                "id": "c52e16426e3c011d15d4e4d9e12e0000",
+                "count": 2
+              },
+              {
+                "descriptor": "Germany, Berlin",
+                "id": "792a5d2a7dc601f7c913f189d40dd9cd",
+                "count": 6
+              },
+              {
+                "descriptor": "Germany, Frankfurt",
+                "id": "0ee6a30cb72c104e8c395ab2ef905b9e",
+                "count": 1
+              },
+              {
+                "descriptor": "Germany, Hamburg",
+                "id": "e2eafa2ef9c201a32a7b86bb7714e1ac",
+                "count": 1
+              },
+              {
+                "descriptor": "Germany, Munich",
+                "id": "51be8165eefb42598a3166350f56f9e6",
+                "count": 9
+              },
+              {
+                "descriptor": "Hong Kong",
+                "id": "ba737f34c8574835ad0ff9b99000cac9",
+                "count": 1
+              },
+              {
+                "descriptor": "IND.BLR.Home Office",
+                "id": "d345cd358cc510010d23601b85bc0000",
+                "count": 1
+              },
+              {
+                "descriptor": "IND.DEL.Home Office",
+                "id": "54c7a76610eb10010ce7aeae74c50000",
+                "count": 1
+              },
+              {
+                "descriptor": "IND.Pune",
+                "id": "91e43cc2ca1a01d1a4aa05e58d0e252b",
+                "count": 14
+              },
+              {
+                "descriptor": "India, Mumbai",
+                "id": "7ecbc1538793012027ee42c91e96aee6",
+                "count": 4
+              },
+              {
+                "descriptor": "Ireland, Dublin",
+                "id": "897a567159c310266e68659866e48c82",
+                "count": 26
+              },
+              {
+                "descriptor": "IRL.Dublin.College Square",
+                "id": "c5c97fa632d0100119a90da5edda0000",
+                "count": 1
+              },
+              {
+                "descriptor": "IRL.Dublin.Dockline",
+                "id": "3da90299d915010a08fad611a87a0000",
+                "count": 1
+              },
+              {
+                "descriptor": "Israel, Tel Aviv",
+                "id": "8aea4ea7838d10005b4e69cb69830000",
+                "count": 4
+              },
+              {
+                "descriptor": "Italy, Milan",
+                "id": "6666d5e0761310348049c49e07ebac6c",
+                "count": 3
+              },
+              {
+                "descriptor": "Japan, Tokyo",
+                "id": "9248082dd0ba104584ac4b3d9356363b",
+                "count": 9
+              },
+              {
+                "descriptor": "JPN.Osaka",
+                "id": "fd77c3fbf03c10005433c04711d20000",
+                "count": 2
+              },
+              {
+                "descriptor": "Korea, Seoul",
+                "id": "4b403f6aebb510496d7d9d2600206f94",
+                "count": 1
+              },
+              {
+                "descriptor": "Malaysia, Kuala Lumpur",
+                "id": "3168012046ad10f79487acb92124e0e5",
+                "count": 2
+              },
+              {
+                "descriptor": "Netherlands, Amsterdam",
+                "id": "e3b0f9245bbd10a76928d9d0921c99dd",
+                "count": 3
+              },
+              {
+                "descriptor": "New Zealand, Auckland",
+                "id": "682482fce5d010d345749e57bdc43de3",
+                "count": 6
+              },
+              {
+                "descriptor": "Norway, Oslo",
+                "id": "95d5f1001a4510522cc97dad8bed508b",
+                "count": 1
+              },
+              {
+                "descriptor": "POL, Remote",
+                "id": "7ae44bd8a8dd011d159b1b9ce46e0000",
+                "count": 3
+              },
+              {
+                "descriptor": "Poland, Warsaw",
+                "id": "e6c0ef18e98610cd2ce82be501346424",
+                "count": 8
+              },
+              {
+                "descriptor": "Singapore",
+                "id": "85a05eb6af5b4562bcd9490a0f696374",
+                "count": 7
+              },
+              {
+                "descriptor": "Spain, Madrid",
+                "id": "1101bfe6c30210538b3da7a5c6d81609",
+                "count": 2
+              },
+              {
+                "descriptor": "Sweden, Stockholm",
+                "id": "8e1d9053f6cf1000992249c9cb8b0000",
+                "count": 5
+              },
+              {
+                "descriptor": "Sweden, Stockholm",
+                "id": "3822dac7048e48f7af1729b720108e2e",
+                "count": 1
+              },
+              {
+                "descriptor": "Switzerland, Zurich",
+                "id": "bb108de1690910c394642452dcdcd136",
+                "count": 2
+              },
+              {
+                "descriptor": "United Kingdom, London",
+                "id": "5a54347fd1fa496e9c9e50e5d982de1d",
+                "count": 14
+              },
+              {
+                "descriptor": "United Kingdom, London",
+                "id": "f4a20e09049f100099e310b3f0520000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, AK, Remote",
+                "id": "ee00a5e27c4d011d159b64d2ff450000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, AL, Remote",
+                "id": "79dc078ddcd3011d15d6d239229d0000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, AR, Home Office",
+                "id": "0e090cb3a74b49f58de3646c229bcc9e",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, AR, Remote",
+                "id": "4d3a30f878c5011d15d64785d8120000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, AZ, Remote",
+                "id": "7ae44bd8a8dd011d159b9178d7bd0000",
+                "count": 4
+              },
+              {
+                "descriptor": "USA, AZ, Scottsdale",
+                "id": "9197fb1d532c10011302bd3784b20000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, CA, Home Office",
+                "id": "240a00b19dce4e668609fd4b8e601b16",
+                "count": 5
+              },
+              {
+                "descriptor": "USA, CA, Pleasanton",
+                "id": "5e834d290de7475ba43b61959f6a9d1c",
+                "count": 81
+              },
+              {
+                "descriptor": "USA, CA, Remote",
+                "id": "3ab10dbed327011d15aeab6561190000",
+                "count": 8
+              },
+              {
+                "descriptor": "USA, CA, San Francisco",
+                "id": "289a125164674dd28c79bc9bb7e46fd8",
+                "count": 18
+              },
+              {
+                "descriptor": "USA, CA, Santa Clara",
+                "id": "596390633720100341633e7b972a0000",
+                "count": 5
+              },
+              {
+                "descriptor": "USA, CA Bay Area, Remote",
+                "id": "03ad8e81362b011d159b7d3e10170000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, CO, Boulder",
+                "id": "9821e80f698e10fe45f138d1947cc62f",
+                "count": 12
+              },
+              {
+                "descriptor": "USA, CO, Denver",
+                "id": "3a7c96b9fb264d0492ef8899556f58a7",
+                "count": 16
+              },
+              {
+                "descriptor": "USA, CO, Home Office",
+                "id": "0996b36927b04a028707ba1f32fbcd1f",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, CO, Remote",
+                "id": "736640bb717f011b73548fe890740000",
+                "count": 4
+              },
+              {
+                "descriptor": "USA, CT, Remote",
+                "id": "3ab10dbed327011d15aec723e0a00000",
+                "count": 4
+              },
+              {
+                "descriptor": "USA, DC, Remote",
+                "id": "4e31200cd95b011d1599e64428670000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, DE, Remote",
+                "id": "79dc078ddcd3011d15d736bf3eaa0000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, FL, Home Office",
+                "id": "6da0ce9c09e74185b79a3301cc0b8be0",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, FL, Remote",
+                "id": "79dc078ddcd3011d15d744139a6a0000",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, GA, Atlanta",
+                "id": "09149267bc324fccba44db134da36767",
+                "count": 41
+              },
+              {
+                "descriptor": "USA, GA, Home Office",
+                "id": "8b086fd573654c9aae7f8432723975dd",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, GA, Remote",
+                "id": "03ad8e81362b011d159bc35e70f00000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, HI, Remote",
+                "id": "7ae44bd8a8dd011d159c01e6c2650000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, IA, Remote",
+                "id": "79dc078ddcd3011d15d76e7f0e3e0000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, ID, Home Office",
+                "id": "4e622f2875b54ec88cc98d4b17115553",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, ID, Remote",
+                "id": "ee00a5e27c4d011d159c1d8b065d0000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, IL, Chicago",
+                "id": "e0e149b40d964e5fb845f6087d90a63c",
+                "count": 18
+              },
+              {
+                "descriptor": "USA, IL, Home Office",
+                "id": "3574c925257c4f2286b13ad165e831c7",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, IL, Remote",
+                "id": "4e31200cd95b011d159a481bb4f10000",
+                "count": 6
+              },
+              {
+                "descriptor": "USA, IN, Remote",
+                "id": "c52e16426e3c011d15d6fa804d440000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, KS, Home Office",
+                "id": "33f5836e6acd4225b4f669c8aa3bdc3b",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, KS, Remote",
+                "id": "4a495540e231011d159c978397110000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, KY, Remote",
+                "id": "03ad8e81362b011d159c27ab89450000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, LA, Remote",
+                "id": "79dc078ddcd3011d15d7c5ab662d0000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, MA, Boston",
+                "id": "3156cbdb27884558ab0cd50910ec861d",
+                "count": 15
+              },
+              {
+                "descriptor": "USA, MA, Home Office",
+                "id": "739b52a97e4244579acec0c21014aba6",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, MA, Remote",
+                "id": "4d3a30f878c5011d15d73ba986380000",
+                "count": 4
+              },
+              {
+                "descriptor": "USA, MD, Home Office",
+                "id": "4141358d40464515a589a68260420d33",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, MD, Remote",
+                "id": "4d3a30f878c5011d15d7497ff49c0000",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, ME, Remote",
+                "id": "4e31200cd95b011d159aae50da030000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, MI, Remote",
+                "id": "4a495540e231011d159cee8cd0dd0000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, MN, Home Office",
+                "id": "b408de106e954ad5a52fd9ec7ddb937f",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, MN, Minneapolis",
+                "id": "1f451b161f8b405487e7ebe5c0a13d6b",
+                "count": 9
+              },
+              {
+                "descriptor": "USA, MN, Remote",
+                "id": "03ad8e81362b011d159c7e2f176b0000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, MO, Home Office",
+                "id": "ce06f0d5498040c8881fd2ddb371a471",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, MO, Remote",
+                "id": "ee00a5e27c4d011d159cbc275d320000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, MS, Remote",
+                "id": "79dc078ddcd3011d15d82a2e2fd10000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, MT, Remote",
+                "id": "4d3a30f878c5011d15d79f7f2bf10000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, NC, Home Office",
+                "id": "62ae58d9ae404d40b28739cc24b8da7c",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, NC, Remote",
+                "id": "79dc078ddcd3011d15d8473fdd7d0000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, ND, Remote",
+                "id": "4a495540e231011d159d4594be1f0000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, NE, Remote",
+                "id": "ee00a5e27c4d011d159d04d458c20000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, NH, Remote",
+                "id": "3ab10dbed327011d15b01e3a24f30000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, NJ, Remote",
+                "id": "ee00a5e27c4d011d159d20a6bc6b0000",
+                "count": 6
+              },
+              {
+                "descriptor": "USA, NM, Home Office",
+                "id": "c34c7f24a2d1404e9d6ba5a8a5c55450",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, NM, Remote",
+                "id": "79dc078ddcd3011d15d88d7355dc0000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, NV, Home Office",
+                "id": "36cf5be91e8944c59be1bf155c362445",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, NV, Remote",
+                "id": "4d3a30f878c5011d15d804851b860000",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, NY, Home Office",
+                "id": "40629c21159e474f8c4705db501e5869",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, NY, New York City",
+                "id": "84e4bb4fde894383a0dbe933bed4bfac",
+                "count": 15
+              },
+              {
+                "descriptor": "USA, NY, New York City",
+                "id": "e4328c07cac21000983dd34b05330000",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, NY, Remote",
+                "id": "4e31200cd95b011d159b6b64027d0000",
+                "count": 5
+              },
+              {
+                "descriptor": "USA, OH, Home Office",
+                "id": "b0ef38edf0b74a948769c85628d1c8a1",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, OH, Mason",
+                "id": "38f95312dd0801086ee4722092580000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, OH, Remote",
+                "id": "3ab10dbed327011d15b0690b92090000",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, OK, Remote",
+                "id": "79dc078ddcd3011d15d8ca05d3160000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, OR, Beaverton",
+                "id": "8368f8b8807f4f4eb52a11debc5dbc78",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, OR, Portland",
+                "id": "58b81130faba1001172ec0f0ce0b0000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, OR, Remote",
+                "id": "ee00a5e27c4d011d159d790ec0780000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, PA, Remote",
+                "id": "4d3a30f878c5011d15d84d49396b0000",
+                "count": 4
+              },
+              {
+                "descriptor": "USA, RI, Remote",
+                "id": "7ae44bd8a8dd011d159d95802f800000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, SC, Remote",
+                "id": "4a495540e231011d159df274b3d80000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, SD, Remote",
+                "id": "03ad8e81362b011d159d81f787790000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, TN, Home Office",
+                "id": "6a562755f4f140a6be135397da67d88a",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, TN, Remote",
+                "id": "3ab10dbed327011d15b0cbd4e8440000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, TX, Austin",
+                "id": "63f4787825e34e7489c2daf345a6eeca",
+                "count": 8
+              },
+              {
+                "descriptor": "USA, TX, Frisco",
+                "id": "8de299d6807c4b728fff741af567fdd2",
+                "count": 10
+              },
+              {
+                "descriptor": "USA, TX, Home Office",
+                "id": "b7e2aaa948c7419e9ba4e4945e421e41",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, TX, Remote",
+                "id": "4e31200cd95b011d159bea564fcf0000",
+                "count": 5
+              },
+              {
+                "descriptor": "USA, UT, Home Office",
+                "id": "eb3c322627a8449daa42d70c82c1dc3b",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, UT, Remote",
+                "id": "4a495540e231011d159e2a1748d20000",
+                "count": 4
+              },
+              {
+                "descriptor": "USA, UT, Salt Lake City",
+                "id": "b9e1bd0308fa45c99ffb2a213df4ea89",
+                "count": 14
+              },
+              {
+                "descriptor": "USA, VA, Home Office",
+                "id": "ce658b58632a4c8992827bd20484110f",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, VA, Remote",
+                "id": "79dc078ddcd3011d15d948875a540000",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, VT, Remote",
+                "id": "4a495540e231011d159e45e935560000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, WA, Home Office",
+                "id": "a81b2c84e262499eaa88746eba4c87b9",
+                "count": 2
+              },
+              {
+                "descriptor": "USA, WA, Remote",
+                "id": "4d3a30f878c5011d15d8cafbd5810000",
+                "count": 4
+              },
+              {
+                "descriptor": "USA, WA, Seattle",
+                "id": "62a48cfecb41101e2011999af07c4fdb",
+                "count": 7
+              },
+              {
+                "descriptor": "USA, WI, Remote",
+                "id": "3ab10dbed327011d15b12a84e99f0000",
+                "count": 3
+              },
+              {
+                "descriptor": "USA, WV, Remote",
+                "id": "4d3a30f878c5011d15d8f217ea260000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, WY, Home Office",
+                "id": "225a2512ee9c42e4bc07302d29a519e3",
+                "count": 1
+              },
+              {
+                "descriptor": "USA, WY, Remote",
+                "id": "7ae44bd8a8dd011d159e3b5808f80000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA.IL.Home Office Chicago Metro",
+                "id": "9219350f6309100e4d4fe00537090000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA.MD.Home Office Washington DC Metro",
+                "id": "1d3fc548857c100e4d7adb9cc8260000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA.NY.Home Office NY Metro Tri-State",
+                "id": "9219350f6309100e4dc82402df0e0000",
+                "count": 1
+              },
+              {
+                "descriptor": "USA.VA.Home Office Washington DC Metro",
+                "id": "b5f779156cca100e4de800b989340000",
+                "count": 2
+              },
+              {
+                "descriptor": "USA.VA.Reston",
+                "id": "dc19140f795310005421c0191f360000",
+                "count": 37
+              },
+              {
+                "descriptor": "USA Remote",
+                "id": "71646621170f01ae159ce0c1dd1a273b",
+                "count": 6
+              },
+              {
+                "descriptor": "Vietnam.Da Nang",
+                "id": "6c9e72f7ea5610011ba30f0422650000",
+                "count": 5
+              },
+              {
+                "descriptor": "Workday USA Offices",
+                "id": "9da5d518486801f61a50c4aedf1ab23f",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "facetParameter": "distance",
+        "descriptor": "Distance",
+        "values": [
+          {
+            "descriptor": "10 miles",
+            "id": "a538cdb60a631000078a2c60ed1700f3",
+            "count": 1
+          },
+          {
+            "descriptor": "25 miles",
+            "id": "a538cdb60a631000078a2c6a410300f4",
+            "count": 1
+          },
+          {
+            "descriptor": "50 miles",
+            "id": "a538cdb60a631000078a2c6eadd300f5",
+            "count": 1
+          },
+          {
+            "descriptor": "100 miles",
+            "id": "a538cdb60a631000078a2c71efcc00f6",
+            "count": 1
+          },
+          {
+            "descriptor": "Any Distance",
+            "id": "a538cdb60a631000078a2c74f73b00f7",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "userAuthenticated": false
+  },
+  "detail": {
+    "jobPostingInfo": {
+      "id": "17f15c265c821000bd9dec166ae90000",
+      "title": "Associate General Counsel",
+      "jobDescription": "<p><b>Your work days are brighter here.</b></p><p></p><p>We’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you&#39;re building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.</p><p></p><p></p><p></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><b>About the Team</b></p>The mission of the Global Legal Services (GLS) team is to enhance the Legal organization’s support for Workday by focusing on simplicity, speed, scale, and skills, thereby accelerating strategic growth and improving the customer experience. The team’s focus areas include developing business strategy for the Legal organization and operational alignment with larger Workday initiatives. The team leads ground-breaking efforts in process optimization, resourcing, and risk management, while enabling operational efficiencies in technology management and data harmonization. The GLS team also focuses on developing skills-based training for the organization and providing solutions through effective project management, strategic analytics, vendor management, and budget coordination.<p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><b>About the Role</b></p><p style=\"text-align:inherit\"></p><p><span><span>The Global Legal Services team is seeking a Director &amp; Associate General Counsel to join our Center of Excellence. In this role, you will lead initiatives to transform how our legal department supports the business, streamlining service delivery to support our scale as a global cloud software leader. You will apply your expertise in commercial contracting and legal technology to design efficient, modern processes, directly impacting how our organization manages risk and supports strategic growth.</span></span></p><p></p><p><b><span><span>Responsibilities include:</span></span></b></p><ul><li><p><span><span>Transform contracting models, workflows, and department processes to achieve optimal efficiency and scale, analyzing complexity, effort and risk </span></span></p></li><li><p><span><span>Implement a modern contracting strategy for streamlined end to end contracting processes for customer, partner, inbound, and professional services </span></span></p></li><li><p><span><span>Develop and maintain transactional infrastructure governance policies and processes and provide direction to the infrastructure transactional councils</span></span></p></li><li><p><span><span>Serve as a trusted advisor to cross-functional leaders and advise on a range of complex legal, business and strategic issues </span></span></p></li><li><p><span><span>Act as a champion for organizational change and deliver change management to executives, legal team, and cross-functional audiences </span></span></p></li></ul><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><b>About You</b></p><p style=\"text-align:inherit\"></p><p><span><span>You have a track record of leading large-scale transformation initiatives, using data-driven metrics to gauge success, and applying a “smart risk” framework to manage risk. As a change agent, you are adept at evolving how the legal department supports the business, driving cultural change, and integrating your legal acumen with modern technology. You will design innovative contracting models and leverage AI, CLM capabilities, and other automation tools to simplify, scale, and accelerate contracting for a $20 billion global company.</span></span></p><p></p><p><b><span><span>Basic Qualifications:</span></span></b></p><ul><li><p><span><span>10&#43; years of experience as a practicing attorney in a law firm or in-house/public sector legal department</span></span></p></li><li><p><span><span>5&#43; in house legal experience with a focus on commercial transactions (experience with professional services, partner programs and inbound/vendor contracting would be a plus) </span></span></p></li><li><p><span><span>5&#43; years experience in modern contract drafting, legal transformation initiatives and contact lifecycle management (CLM) concepts </span></span></p></li><li><p><span><span>J.D. Degree and membership in at least 1 state bar</span><br /><span> </span></span></p></li></ul><p><b><span><span>Other Qualifications:</span></span></b></p><ul><li><p><span><span>Deep understanding of the commercial, vendor, partner, and strategic contracting model needs of a Fortune 500 cloud software provider</span></span></p></li><li><p><span><span>Substantial background in providing legal guidance to global entities on commercial contracting matters</span></span></p></li><li><p><span><span>Excellent contract drafting skills</span></span></p></li><li><p><span><span>Experience negotiating customer/sales contracts with large enterprise organizations</span></span></p></li><li><p><span><span>Proven track record of advising cross-functional leaders within rapidly expanding organizations</span></span></p></li><li><p><span><span>Analytical and methodological approach to problem-solving with keen attention to detail and pragmatic risk management</span></span></p></li><li><p><span><span>Experience working in an agile environment and collaborating effectively with cross-functional teams</span></span></p></li><li><p><span><span>Ability to identify and leverage workflow automation tools to streamline operations and improve business efficiency</span></span></p></li><li><p><span><span>Ability to work independently and manage multiple tasks simultaneously</span></span></p></li><li><p><span><span>Strong communication and listening skills to effectively gather requirements and maintain stakeholder relationships</span></span></p></li><li><p><span><span>A strong interest in AI solutions and their application in data analysis, with a willingness to learn and contribute to model development and deployment</span></span></p></li></ul><p><br /><b>Workday Pay Transparency Statement</b></p><p></p><p>The annualized base salary ranges for the primary location and any additional locations are listed below.  Workday pay ranges vary based on work location. As a part of the total compensation package, this role may be eligible for the Workday Bonus Plan or a role-specific commission/bonus, as well as annual refresh stock grants. Recruiters can share more detail during the hiring process. Each candidate’s compensation offer will be based on multiple factors including, but not limited to, geography, experience, skills, job duties, and business need, among other things. For more information regarding Workday’s comprehensive benefits, please <a target=\"_blank\" href=\"https://workdaybenefits.com/us/welcome-to-workday-benefits/prospective-workmates\"><span style=\"color:#0000ff\"><u>click here</u></span></a>.</p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p>Primary Location: USA.AZ.Scottsdale<p style=\"text-align:inherit\"><br /> </p>Primary Location Base Pay Range:  $198,800 USD - $298,200 USD<p style=\"text-align:inherit\"><br /> </p>Additional US Location(s) Base Pay Range: $188,900 USD - $335,500 USD<p></p><p>Additional Considerations:  </p><p></p><p></p>If performed in Colorado, the pay range for this job is $198,800 - $298,200 USD based on min and max pay range for that role if performed in CO.<p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><div><div><div><div><div><div><div><p style=\"text-align:left\"><span>The application deadline for this role is the same as the posting end date stated as below:</span><br /> </p></div></div></div></div></div></div></div>12/04/2026<p><br /><br /><b>Our Approach to Flexible Work</b><br /> </p><p><span>With Flex Work, we’re combining the best of both worlds: in-person time and remote. Our approach enables our teams to deepen connections, maintain a strong community, and do their best work. We know that flexibility can take shape in many ways, so rather than a number of required days in-office each week, we simply </span><b>spend at least half (50%) of our time each quarter in the office or in the field</b><span> with our customers, prospects, and partners (depending on role). This means you&#39;ll have the freedom to create a flexible schedule that caters to your business, team, and personal needs, while being intentional to make the most of time spent together. Those in our remote &#34;home office&#34; roles also have the opportunity to come together in our offices for important moments that matter.</span></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><span>Pursuant to applicable Fair Chance law, Workday will consider for employment qualified applicants with arrest and conviction records.</span></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><span>Workday is an Equal Opportunity Employer including individuals with disabilities and protected veterans.</span></p><br /><p><span style=\"color:#292a2e\">Workday is committed to providing reasonable accommodations for qualified individuals during our application process, in order to perform one or more essential functions of their job, as well as regarding the use of AI tools for employment decision-making to any degree. Please see below for more details including how to request an accommodation as a qualified veteran, due to a disability or for religious reasons, or as otherwise provided under applicable law. </span></p><br /><p><span style=\"color:#292a2e\">Workday prohibits taking adverse action against any candidate or employee for reporting a possible violation of this policy, requesting one or more work accommodations, exercising a privacy right, or cooperating in an investigation in accordance with applicable law. Any employee who retaliates against a candidate or employee for doing so may be subject to disciplinary action, up to and including termination of employment, to the fullest extent allowable under applicable law. </span></p><br /><p><span style=\"color:#292a2e\">If you require a reasonable accommodation, you may email </span><a target=\"_blank\" href=\"mailto:accommodations&#64;workday.com\"><span style=\"color:#1868db\"><u>accommodations&#64;workday.com</u></span></a><span style=\"color:#292a2e\">, as far in advance as possible.</span></p><br /><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><b><span>Are you being referred to one of our roles? If so, ask your connection at Workday about our Employee Referral process!</span></b></p><p>At Workday, we value our candidates’ privacy and data security.  Workday will never ask candidates to apply to jobs through websites that are not Workday Careers. </p><p>  </p><p>Please be aware of sites that may ask for you to input your data in connection with a job posting that appears to be from Workday but is not.</p><p>  </p><p>In addition, Workday will never ask candidates to pay a recruiting fee, or pay for consulting or coaching services, in order to apply for a job at Workday.</p>",
+      "location": "USA, AZ, Scottsdale",
+      "additionalLocations": [
+        "USA, UT, Salt Lake City",
+        "USA, GA, Atlanta",
+        "USA, CO, Boulder",
+        "USA, IL, Chicago",
+        "USA, CO, Denver",
+        "USA, TX, Austin",
+        "USA, CA, Pleasanton"
+      ],
+      "postedOn": "Posted Today",
+      "startDate": "2026-11-30",
+      "timeType": "Full Time",
+      "jobReqId": "JR-0109272",
+      "jobPostingId": "Associate-General-Counsel_JR-0109272",
+      "jobPostingSiteId": "Workday",
+      "country": {
+        "descriptor": "United States of America",
+        "id": "bc33aa3152ec42d4995f4791a106ed09"
+      },
+      "canApply": true,
+      "posted": true,
+      "includeResumeParsing": true,
+      "jobRequisitionLocation": {
+        "descriptor": "USA, AZ, Scottsdale",
+        "country": {
+          "descriptor": "United States of America",
+          "id": "bc33aa3152ec42d4995f4791a106ed09",
+          "alpha2Code": "US"
+        }
+      },
+      "remoteType": "Flex",
+      "externalUrl": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-AZ-Scottsdale/Associate-General-Counsel_JR-0109272",
+      "questionnaireId": "ccc084dd696010002a38cb2dc2460000",
+      "timeLeftToApply": "3 days left to apply",
+      "endDate": "2026-12-04",
+      "jobPostingEndDateAsText": "End Date: December 4, 2026"
+    },
+    "hiringOrganization": {
+      "name": "Workday, Inc.",
+      "url": ""
+    },
+    "similarJobs": [],
+    "userAuthenticated": false
+  }
+}

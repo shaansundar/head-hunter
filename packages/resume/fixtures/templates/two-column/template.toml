@@ -1,0 +1,7 @@
+name = "two-column"
+label = "Seeded: two columns"
+ats_safe = false
+font_size = 10
+min_font_size = 10
+leading = 0.5
+margin = 0.6

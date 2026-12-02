@@ -1,0 +1,8 @@
+name = "academic"
+label = "Academic"
+description = "Serif (EB Garamond), centered header, small-caps headings. Suits research and publication-heavy CVs."
+ats_safe = true
+font_size = 11
+min_font_size = 10
+leading = 0.55
+margin = 0.8

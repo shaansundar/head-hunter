@@ -1,0 +1,26 @@
+{
+  "name": "@hh/integrations",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@hh/core": "workspace:*",
+    "@hh/db": "workspace:*",
+    "@napi-rs/keyring": "^2.1.2",
+    "grammy": "^1.48.0",
+    "zod": "^4.6.7",
+    "@googleapis/gmail": "^22.1.0",
+    "google-auth-library": "^11.3.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "6.0.3"
+  }
+}

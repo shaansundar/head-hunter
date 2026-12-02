@@ -1,0 +1,31 @@
+PRIYA RAMAN
+Senior Data Engineer
+priya.raman@example.com | +91 90000 11111 | Bengaluru, India
+linkedin.com/in/priya-raman-example | github.com/priyaraman-example
+
+SUMMARY
+Data engineer with 8 years building batch and streaming pipelines for fintech and e-commerce.
+
+EXPERIENCE
+Senior Data Engineer, Northwind Payments, Bengaluru (Mar 2021 - Present)
+- Cut warehouse cost 38% by migrating 120 Airflow DAGs to dbt and Snowflake.
+- Led a team of 4 engineers that shipped a self-serve metrics layer used by 300+ analysts.
+- Built a Kafka-based fraud signal pipeline processing 2 million events per day.
+
+Data Engineer, Contoso Retail, Pune (Jul 2017 - Feb 2021)
+- Designed the order analytics star schema in Redshift serving 40 dashboards.
+- Reduced nightly ETL runtime from 6 hours to 90 minutes with Spark partition tuning.
+
+Software Engineer, Fabrikam Labs, Chennai (Jun 2015 - Jun 2017)
+- Built REST APIs in Python and Flask for an internal inventory tool.
+
+SKILLS
+Languages: Python, SQL, Scala
+Data: dbt, Airflow, Spark, Kafka, Snowflake, Redshift
+Cloud: AWS, GCP
+
+EDUCATION
+B.Tech, Computer Science, Anna University (2011 - 2015)
+
+CERTIFICATIONS
+AWS Certified Data Analytics - Specialty (2022)

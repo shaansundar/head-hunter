@@ -1,0 +1,18 @@
+{
+  "required": [
+    "firstName",
+    "lastName",
+    "city",
+    "phone",
+    "source",
+    "workExperience1_jobTitle",
+    "workExperience1_company",
+    "workExperience1_from",
+    "q_authorized",
+    "q_notice",
+    "terms_agree"
+  ],
+  "files": ["resume"],
+  "patterns": { "workExperience1_jobTitle": "^(?!.*(Senoir|Enginer)).+$", "workExperience1_from": "^03/2021$" },
+  "confirm": ""
+}

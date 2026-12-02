@@ -1,0 +1,9 @@
+name = "letter"
+label = "Cover letter"
+description = "Cover letters (kind=letter)."
+ats_safe = true
+kind = "letter"
+font_size = 11
+min_font_size = 10
+leading = 0.65
+margin = 0.9

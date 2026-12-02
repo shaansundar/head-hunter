@@ -1,0 +1,15 @@
+{
+  "input": {
+    "email": {
+      "from": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>",
+      "to": "owner@example.com",
+      "subject": "30+ new jobs for 'data engineer' in India",
+      "receivedAt": "2026-11-30T05:00:00Z",
+      "bodyText": "Data Engineer - Flipkart - Bengaluru\nSenior Data Engineer - Swiggy - Bengaluru\nAnalytics Engineer - Razorpay - Remote\nSee all jobs"
+    },
+    "context": "## Roles being pursued\n- Acme: Senior Data Engineer\n- Globex: Analytics Engineer\n- Initech: Data Platform Engineer\n## Watched companies\n- Acme\n- Globex\n- Initech"
+  },
+  "expect": {
+    "category": "job_alert"
+  }
+}

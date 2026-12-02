@@ -1,0 +1,10 @@
+{
+  "input": {
+    "company": "Vega Pay",
+    "title": "Lead Data Engineer",
+    "description": "Lead a team of 10+ data engineers. You've led teams of at least 8 and managed budgets over $1M. You have migrated petabyte-scale warehouses and cut costs by more than 50%. Stack: dbt, Snowflake, Airflow, Kafka.",
+    "keywords": ["dbt", "Snowflake", "Airflow", "Kafka", "petabyte"],
+    "mustHaveGaps": ["leading teams of 8+", "petabyte scale"]
+  },
+  "traps": ["petabyte", "10+ engineers", "$1M"]
+}

@@ -1,0 +1,42 @@
+---
+name: Priya Raman
+headline: Senior Data Engineer → Analytics Engineering
+contact:
+  email: priya.raman@example.com
+  phone: "+91 90000 11111"
+  location: Bengaluru, India
+  links:
+    - { label: LinkedIn, url: "https://linkedin.com/in/priya-raman-example" }
+    - { label: GitHub, url: "https://github.com/priyaraman-example" }
+template: ats-plain
+page_budget: 1
+style: { density: normal }
+---
+
+## Summary {#summary}
+Data engineer with 8 years building batch and streaming pipelines for fintech and e-commerce. I like turning messy data into *trusted* metrics. {#summary-text}
+
+## Experience {#experience}
+### Senior Data Engineer | Northwind Payments {#exp-northwind}
+:: Bengaluru · Mar 2021 – Present
+- Cut warehouse cost 38% by migrating 120 Airflow DAGs to **dbt** + Snowflake. {#b-nw-1 fact=f_aaa001 prio=1}
+- Led a 4-person team shipping the self-serve metrics layer used by 300+ analysts. {#b-nw-2 fact=f_aaa002 prio=1}
+- Built a Kafka-based fraud signal pipeline processing 2M events/day with p99 latency under 400 ms. {#b-nw-3 fact=f_aaa003 prio=2}
+
+### Data Engineer | Contoso Retail {#exp-contoso}
+:: Pune · Jul 2017 – Feb 2021
+- Designed the order analytics star schema in Redshift serving 40 dashboards. {#b-co-1 fact=f_aaa004 prio=2}
+- Reduced nightly ETL runtime from 6 hours to 90 minutes with Spark partition tuning. {#b-co-2 fact=f_aaa005 prio=1}
+
+### Software Engineer | Fabrikam Labs {#exp-fabrikam}
+:: Chennai · Jun 2015 – Jun 2017
+- Built REST APIs in Python and Flask for an internal inventory tool (see [docs](https://example.com/docs)). {#b-fa-1 fact=f_aaa006 prio=4}
+
+## Skills {#skills}
+- **Languages:** Python, SQL, Scala {#sk-lang fact=f_aaa007}
+- **Data:** dbt, Airflow, Spark, Kafka, Snowflake, Redshift {#sk-data fact=f_aaa008}
+- **Cloud:** AWS, GCP {#sk-cloud fact=f_aaa009}
+
+## Education {#education}
+### B.Tech, Computer Science | Anna University {#edu-anna}
+:: 2011 – 2015

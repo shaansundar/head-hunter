@@ -1,0 +1,6 @@
+{
+  "required": ["name", "email", "phone", "years"],
+  "files": ["resume"],
+  "patterns": { "phone": "^\\+[0-9]{1,3} ?[0-9 ]{8,}$", "years": "^[0-9]{1,2}$" },
+  "confirm": "/validation/acme/thanks"
+}

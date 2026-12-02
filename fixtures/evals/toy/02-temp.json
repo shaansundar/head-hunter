@@ -1,0 +1,1 @@
+{ "input": { "question": "Convert 98.6 Fahrenheit to Celsius." }, "expect": { "answer": 37 } }

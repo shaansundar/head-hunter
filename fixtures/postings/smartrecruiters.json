@@ -1,0 +1,662 @@
+{
+ "list": {
+  "offset": 0,
+  "limit": 3,
+  "totalFound": 5195,
+  "content": [
+   {
+    "id": "744000164330639",
+    "name": "Praktikum Marketing & Customer Success bei Bosch OfficeOn",
+    "uuid": "34fd9bc0-94a3-420e-95c3-c6da1426a1e3",
+    "jobAdId": "6d1cc7d9-cafd-4fef-bd8d-fcccdc618594",
+    "defaultJobAd": true,
+    "refNumber": "REF302150W",
+    "company": {
+     "identifier": "BoschGroup",
+     "name": "Bosch Group"
+    },
+    "releasedDate": "2026-11-30T15:13:21.855Z",
+    "location": {
+     "city": "Leinfelden-Echterdingen",
+     "region": "BW",
+     "country": "de",
+     "address": "Max-Lang-Straße 40-46",
+     "postalCode": "70771",
+     "remote": false,
+     "hybrid": true,
+     "latitude": "48.69803539999999",
+     "longitude": "9.1445175",
+     "fullLocation": "Leinfelden-Echterdingen, BW, Germany"
+    },
+    "industry": {
+     "id": "consumer_goods",
+     "label": "Consumer Goods"
+    },
+    "department": {},
+    "function": {
+     "id": "marketing",
+     "label": "Marketing"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    },
+    "experienceLevel": {
+     "id": "internship",
+     "label": "Internship"
+    },
+    "customField": [
+     {
+      "fieldId": "5abe2a4ab60a5e486a2d9b1d",
+      "fieldLabel": "Contract type",
+      "valueId": "98487475-2a49-44f5-a615-408b525b3821",
+      "valueLabel": "Limited"
+     },
+     {
+      "fieldId": "5abe28e96d8bc56863dd9746",
+      "fieldLabel": "Tariff Area",
+      "valueId": "45a4fe7c-ec96-4eda-907f-4aa0356a7704",
+      "valueLabel": "Not tariff-bound / non-tariff / SLx"
+     },
+     {
+      "fieldId": "586a99b5e4b0daa006ae1079",
+      "fieldLabel": "Working Location",
+      "valueId": "bac899b8-752c-42ea-a981-572b5b75d343",
+      "valueLabel": "Leinfelden - Echterdingen"
+     },
+     {
+      "fieldId": "5abe295a6d8bc56863dd9747",
+      "fieldLabel": "Global Salary Level",
+      "valueId": "80ae06a1-4738-48e8-8aea-4613f58ecd57",
+      "valueLabel": "Others"
+     },
+     {
+      "fieldId": "69ca83a2489188782a1e9f87",
+      "fieldLabel": "Direct Or Indirect",
+      "valueId": "1aefbf4c-c10a-422e-a975-a504a7117792",
+      "valueLabel": "Indirect"
+     },
+     {
+      "fieldId": "COUNTRY",
+      "fieldLabel": "Country/Region",
+      "valueId": "de",
+      "valueLabel": "Germany"
+     },
+     {
+      "fieldId": "586a9b22e4b05fd937b8609a",
+      "fieldLabel": "Local Grade",
+      "valueId": "3830e7ee-7637-48d4-8c1a-45ff4d10910c",
+      "valueLabel": "Others"
+     },
+     {
+      "fieldId": "5aca30e46d8bc56863dd98d8",
+      "fieldLabel": "Tags",
+      "valueId": "f8aadd7e-9952-41c5-af48-02debb3e9010",
+      "valueLabel": "Please enter Career Site Tags"
+     },
+     {
+      "fieldId": "586a997ee4b05fd937b86098",
+      "fieldLabel": "Legal Entity(acronym)",
+      "valueId": "288dcf16-abd1-4f1d-9deb-3c995b497693",
+      "valueLabel": "PTDE"
+     },
+     {
+      "fieldId": "6463ee88f4ba4e3063baf201",
+      "fieldLabel": "Do you want to publish on StepStone?",
+      "valueId": "5449f11a-cf85-46db-80b7-8540bb088d65",
+      "valueLabel": "No"
+     },
+     {
+      "fieldId": "5abe29f9b60a5e486a2d9b1c",
+      "fieldLabel": "Working hours",
+      "valueId": "60756b3e-dbab-4353-ac3a-0064d2bb27d8",
+      "valueLabel": "Full-time"
+     },
+     {
+      "fieldId": "586a9995e4b0daa006ae1078",
+      "fieldLabel": "Legal Entity",
+      "valueId": "a7e6dd93-bb68-4b8c-ba24-c6b50f63ab3e",
+      "valueLabel": "Robert Bosch Power Tools GmbH"
+     },
+     {
+      "fieldId": "691cf1c93001c782b9560ab7",
+      "fieldLabel": "Division full name",
+      "valueId": "d46bc602-375e-4c5b-8773-170f49339203",
+      "valueLabel": "Power Tools"
+     },
+     {
+      "fieldId": "5abe27936d8bc56863dd9745",
+      "fieldLabel": "Position type",
+      "valueId": "f524b939-fe55-407b-a0b0-e8f4eec28997",
+      "valueLabel": "Intern"
+     },
+     {
+      "fieldId": "586a971ee4b0daa006ae1077",
+      "fieldLabel": "Brands",
+      "valueId": "default",
+      "valueLabel": "Bosch Group"
+     },
+     {
+      "fieldId": "586a996ce4b05fd937b86097",
+      "fieldLabel": "Working Country",
+      "valueId": "34525254-83b2-42bc-9932-cf9f16db5281",
+      "valueLabel": "Germany"
+     },
+     {
+      "fieldId": "586a99a5e4b05fd937b86099",
+      "fieldLabel": "Division",
+      "valueId": "PT",
+      "valueLabel": "PT"
+     },
+     {
+      "fieldId": "5aca31126d8bc56863dd98d9",
+      "fieldLabel": "Career Site Tags",
+      "valueLabel": "SaaS,handwerkersoftware"
+     }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000164330639",
+    "language": {
+     "code": "de",
+     "label": "German",
+     "labelNative": "Deutsch"
+    }
+   },
+   {
+    "id": "744000164324669",
+    "name": "Akvizíciós projektvezető I Acquisition Project Leader",
+    "uuid": "4cfae0cf-cee9-489b-b1c6-ec136e989c61",
+    "jobAdId": "2b7f3e15-c532-480a-a889-d3996b6a0b8b",
+    "defaultJobAd": true,
+    "refNumber": "REF302120V",
+    "company": {
+     "identifier": "BoschGroup",
+     "name": "Bosch Group"
+    },
+    "releasedDate": "2026-11-30T14:54:49.643Z",
+    "location": {
+     "city": "Hatvan",
+     "country": "hu",
+     "address": "Robert Bosch út",
+     "postalCode": "3000",
+     "remote": false,
+     "hybrid": true,
+     "latitude": "47.6712632",
+     "longitude": "19.647456",
+     "fullLocation": "Hatvan, , Hungary"
+    },
+    "industry": {
+     "id": "automotive",
+     "label": "Automotive"
+    },
+    "department": {},
+    "function": {
+     "id": "project_management",
+     "label": "Project Management"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    },
+    "experienceLevel": {
+     "id": "executive",
+     "label": "Executive"
+    },
+    "customField": [
+     {
+      "fieldId": "5abe2a4ab60a5e486a2d9b1d",
+      "fieldLabel": "Contract type",
+      "valueId": "1e46492b-d24f-460c-b095-38cf08a778d8",
+      "valueLabel": "Unlimited"
+     },
+     {
+      "fieldId": "5abe28e96d8bc56863dd9746",
+      "fieldLabel": "Tariff Area",
+      "valueId": "5a5f5198-846e-40f9-a392-a572a6c71e28",
+      "valueLabel": "Hungary Local Grades"
+     },
+     {
+      "fieldId": "586a99b5e4b0daa006ae1079",
+      "fieldLabel": "Working Location",
+      "valueId": "fa239d3f-7877-4fba-8549-d55b5c2ad7e8",
+      "valueLabel": "Hatvan"
+     },
+     {
+      "fieldId": "5abe295a6d8bc56863dd9747",
+      "fieldLabel": "Global Salary Level",
+      "valueId": "4eb55129-0528-4879-b132-1d17e25df928",
+      "valueLabel": "Senior/ Upper Tariff"
+     },
+     {
+      "fieldId": "69ca83a2489188782a1e9f87",
+      "fieldLabel": "Direct Or Indirect",
+      "valueId": "1aefbf4c-c10a-422e-a975-a504a7117792",
+      "valueLabel": "Indirect"
+     },
+     {
+      "fieldId": "COUNTRY",
+      "fieldLabel": "Country/Region",
+      "valueId": "hu",
+      "valueLabel": "Hungary"
+     },
+     {
+      "fieldId": "586a9b22e4b05fd937b8609a",
+      "fieldLabel": "Local Grade",
+      "valueId": "003fe108-7edd-4088-89cc-f4eca49cafc2",
+      "valueLabel": "HU_PC10"
+     },
+     {
+      "fieldId": "586a997ee4b05fd937b86098",
+      "fieldLabel": "Legal Entity(acronym)",
+      "valueId": "0aded8c2-d594-4885-ac8e-4a4de1d07fc1",
+      "valueLabel": "RBHH"
+     },
+     {
+      "fieldId": "5abe29f9b60a5e486a2d9b1c",
+      "fieldLabel": "Working hours",
+      "valueId": "60756b3e-dbab-4353-ac3a-0064d2bb27d8",
+      "valueLabel": "Full-time"
+     },
+     {
+      "fieldId": "586a9995e4b0daa006ae1078",
+      "fieldLabel": "Legal Entity",
+      "valueId": "fcedaf88-ca6c-4da8-b32d-f6084438ee00",
+      "valueLabel": "Robert Bosch Elektronika Gyártó Kft."
+     },
+     {
+      "fieldId": "69ce86cd542ae4a67c1eb07f",
+      "fieldLabel": "HU Internship type",
+      "valueId": "9a3b6dd5-b235-4bfe-a753-cad3a0669739",
+      "valueLabel": "N/A"
+     },
+     {
+      "fieldId": "691cf1c93001c782b9560ab7",
+      "fieldLabel": "Division full name",
+      "valueId": "acbd0fb4-afd1-49f8-8abc-ec454a4e33bd",
+      "valueLabel": "Mobility Electronics"
+     },
+     {
+      "fieldId": "5abe27936d8bc56863dd9745",
+      "fieldLabel": "Position type",
+      "valueId": "c7b4da31-6f38-405a-b2e8-08a76e3c3f2c",
+      "valueLabel": "Professional"
+     },
+     {
+      "fieldId": "586a971ee4b0daa006ae1077",
+      "fieldLabel": "Brands",
+      "valueId": "default",
+      "valueLabel": "Bosch Group"
+     },
+     {
+      "fieldId": "586a996ce4b05fd937b86097",
+      "fieldLabel": "Working Country",
+      "valueId": "feb56b03-fbfd-4998-9979-de204555c336",
+      "valueLabel": "Hungary"
+     },
+     {
+      "fieldId": "586a99a5e4b05fd937b86099",
+      "fieldLabel": "Division",
+      "valueId": "AE",
+      "valueLabel": "ME"
+     }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000164324669",
+    "language": {
+     "code": "en-GB",
+     "label": "English (UK)",
+     "labelNative": "English (UK)"
+    }
+   },
+   {
+    "id": "744000164321632",
+    "name": "Praktikum im Bereich User Experience - UX-Design oder User Research",
+    "uuid": "56a7ddba-aa7d-4cbb-8fc7-69ba6ead4481",
+    "jobAdId": "ff5fdae4-cf8e-43e8-b451-f1bd4fe44582",
+    "defaultJobAd": true,
+    "refNumber": "REF302145Z",
+    "company": {
+     "identifier": "BoschGroup",
+     "name": "Bosch Group"
+    },
+    "releasedDate": "2026-11-30T14:45:05.165Z",
+    "location": {
+     "city": "Stuttgart",
+     "region": "BW",
+     "country": "de",
+     "address": "Borsigstraße 4",
+     "postalCode": "70469",
+     "remote": false,
+     "hybrid": true,
+     "latitude": "48.81458019999999",
+     "longitude": "9.170150699999999",
+     "fullLocation": "Stuttgart, BW, Germany"
+    },
+    "industry": {
+     "id": "automotive",
+     "label": "Automotive"
+    },
+    "department": {},
+    "function": {
+     "id": "information_technology",
+     "label": "Information Technology"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    },
+    "experienceLevel": {
+     "id": "internship",
+     "label": "Internship"
+    },
+    "customField": [
+     {
+      "fieldId": "5abe2a4ab60a5e486a2d9b1d",
+      "fieldLabel": "Contract type",
+      "valueId": "98487475-2a49-44f5-a615-408b525b3821",
+      "valueLabel": "Limited"
+     },
+     {
+      "fieldId": "5abe28e96d8bc56863dd9746",
+      "fieldLabel": "Tariff Area",
+      "valueId": "45a4fe7c-ec96-4eda-907f-4aa0356a7704",
+      "valueLabel": "Not tariff-bound / non-tariff / SLx"
+     },
+     {
+      "fieldId": "586a99b5e4b0daa006ae1079",
+      "fieldLabel": "Working Location",
+      "valueId": "87443793-fef1-44fb-85ce-c8f0ea5d2e05",
+      "valueLabel": "Stuttgart - Feuerbach"
+     },
+     {
+      "fieldId": "5abe295a6d8bc56863dd9747",
+      "fieldLabel": "Global Salary Level",
+      "valueId": "80ae06a1-4738-48e8-8aea-4613f58ecd57",
+      "valueLabel": "Others"
+     },
+     {
+      "fieldId": "69ca83a2489188782a1e9f87",
+      "fieldLabel": "Direct Or Indirect",
+      "valueId": "1aefbf4c-c10a-422e-a975-a504a7117792",
+      "valueLabel": "Indirect"
+     },
+     {
+      "fieldId": "COUNTRY",
+      "fieldLabel": "Country/Region",
+      "valueId": "de",
+      "valueLabel": "Germany"
+     },
+     {
+      "fieldId": "586a9b22e4b05fd937b8609a",
+      "fieldLabel": "Local Grade",
+      "valueId": "3830e7ee-7637-48d4-8c1a-45ff4d10910c",
+      "valueLabel": "Others"
+     },
+     {
+      "fieldId": "5aca30e46d8bc56863dd98d8",
+      "fieldLabel": "Tags",
+      "valueId": "f8aadd7e-9952-41c5-af48-02debb3e9010",
+      "valueLabel": "Please enter Career Site Tags"
+     },
+     {
+      "fieldId": "586a997ee4b05fd937b86098",
+      "fieldLabel": "Legal Entity(acronym)",
+      "valueId": "de1f1b31-787f-43b1-88fd-4eb5428a9db8",
+      "valueLabel": "RB"
+     },
+     {
+      "fieldId": "6463ee88f4ba4e3063baf201",
+      "fieldLabel": "Do you want to publish on StepStone?",
+      "valueId": "5449f11a-cf85-46db-80b7-8540bb088d65",
+      "valueLabel": "No"
+     },
+     {
+      "fieldId": "5abe29f9b60a5e486a2d9b1c",
+      "fieldLabel": "Working hours",
+      "valueId": "60756b3e-dbab-4353-ac3a-0064d2bb27d8",
+      "valueLabel": "Full-time"
+     },
+     {
+      "fieldId": "586a9995e4b0daa006ae1078",
+      "fieldLabel": "Legal Entity",
+      "valueId": "09a12231-6c9c-4061-a114-3ac523872781",
+      "valueLabel": "Robert Bosch GmbH"
+     },
+     {
+      "fieldId": "691cf1c93001c782b9560ab7",
+      "fieldLabel": "Division full name",
+      "valueId": "97356ca1-1888-46b6-b7ce-237363ff5944",
+      "valueLabel": "Bosch Digital"
+     },
+     {
+      "fieldId": "5abe27936d8bc56863dd9745",
+      "fieldLabel": "Position type",
+      "valueId": "f524b939-fe55-407b-a0b0-e8f4eec28997",
+      "valueLabel": "Intern"
+     },
+     {
+      "fieldId": "586a971ee4b0daa006ae1077",
+      "fieldLabel": "Brands",
+      "valueId": "default",
+      "valueLabel": "Bosch Group"
+     },
+     {
+      "fieldId": "586a996ce4b05fd937b86097",
+      "fieldLabel": "Working Country",
+      "valueId": "34525254-83b2-42bc-9932-cf9f16db5281",
+      "valueLabel": "Germany"
+     },
+     {
+      "fieldId": "586a99a5e4b05fd937b86099",
+      "fieldLabel": "Division",
+      "valueId": "68add7cc-a8f7-4f71-b4ac-9edc4b0ad2db",
+      "valueLabel": "BD"
+     },
+     {
+      "fieldId": "5aca31126d8bc56863dd98d9",
+      "fieldLabel": "Career Site Tags",
+      "valueLabel": "KI,AI,Künstliche Intelligenz,Artificial Intelligence"
+     }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000164321632",
+    "language": {
+     "code": "de",
+     "label": "German",
+     "labelNative": "Deutsch"
+    }
+   }
+  ]
+ },
+ "detail": {
+  "id": "744000164330639",
+  "name": "Praktikum Marketing & Customer Success bei Bosch OfficeOn",
+  "uuid": "34fd9bc0-94a3-420e-95c3-c6da1426a1e3",
+  "jobId": "3b5c8bb7-e20b-46b1-bfd6-63f176607722",
+  "jobAdId": "6d1cc7d9-cafd-4fef-bd8d-fcccdc618594",
+  "defaultJobAd": true,
+  "refNumber": "REF302150W",
+  "company": {
+   "name": "Bosch Group",
+   "identifier": "BoschGroup"
+  },
+  "location": {
+   "city": "Leinfelden-Echterdingen",
+   "region": "BW",
+   "country": "de",
+   "address": "Max-Lang-Straße 40-46",
+   "postalCode": "70771",
+   "remote": false,
+   "hybrid": true,
+   "latitude": "48.69803539999999",
+   "longitude": "9.1445175",
+   "fullLocation": "Leinfelden-Echterdingen, BW, Germany"
+  },
+  "customField": [
+   {
+    "fieldId": "5abe2a4ab60a5e486a2d9b1d",
+    "fieldLabel": "Contract type",
+    "valueId": "98487475-2a49-44f5-a615-408b525b3821",
+    "valueLabel": "Limited"
+   },
+   {
+    "fieldId": "5abe28e96d8bc56863dd9746",
+    "fieldLabel": "Tariff Area",
+    "valueId": "45a4fe7c-ec96-4eda-907f-4aa0356a7704",
+    "valueLabel": "Not tariff-bound / non-tariff / SLx"
+   },
+   {
+    "fieldId": "5aca30e46d8bc56863dd98d8",
+    "fieldLabel": "Tags",
+    "valueId": "f8aadd7e-9952-41c5-af48-02debb3e9010",
+    "valueLabel": "Please enter Career Site Tags"
+   },
+   {
+    "fieldId": "5aca31126d8bc56863dd98d9",
+    "fieldLabel": "Career Site Tags",
+    "valueLabel": "SaaS,handwerkersoftware"
+   },
+   {
+    "fieldId": "586a997ee4b05fd937b86098",
+    "fieldLabel": "Legal Entity(acronym)",
+    "valueId": "288dcf16-abd1-4f1d-9deb-3c995b497693",
+    "valueLabel": "PTDE"
+   },
+   {
+    "fieldId": "6463ee88f4ba4e3063baf201",
+    "fieldLabel": "Do you want to publish on StepStone?",
+    "valueId": "5449f11a-cf85-46db-80b7-8540bb088d65",
+    "valueLabel": "No"
+   },
+   {
+    "fieldId": "586a99b5e4b0daa006ae1079",
+    "fieldLabel": "Working Location",
+    "valueId": "bac899b8-752c-42ea-a981-572b5b75d343",
+    "valueLabel": "Leinfelden - Echterdingen"
+   },
+   {
+    "fieldId": "5abe295a6d8bc56863dd9747",
+    "fieldLabel": "Global Salary Level",
+    "valueId": "80ae06a1-4738-48e8-8aea-4613f58ecd57",
+    "valueLabel": "Others"
+   },
+   {
+    "fieldId": "69ca83a2489188782a1e9f87",
+    "fieldLabel": "Direct Or Indirect",
+    "valueId": "1aefbf4c-c10a-422e-a975-a504a7117792",
+    "valueLabel": "Indirect"
+   },
+   {
+    "fieldId": "5abe29f9b60a5e486a2d9b1c",
+    "fieldLabel": "Working hours",
+    "valueId": "60756b3e-dbab-4353-ac3a-0064d2bb27d8",
+    "valueLabel": "Full-time"
+   },
+   {
+    "fieldId": "586a9995e4b0daa006ae1078",
+    "fieldLabel": "Legal Entity",
+    "valueId": "a7e6dd93-bb68-4b8c-ba24-c6b50f63ab3e",
+    "valueLabel": "Robert Bosch Power Tools GmbH"
+   },
+   {
+    "fieldId": "691cf1c93001c782b9560ab7",
+    "fieldLabel": "Division full name",
+    "valueId": "d46bc602-375e-4c5b-8773-170f49339203",
+    "valueLabel": "Power Tools"
+   },
+   {
+    "fieldId": "5abe27936d8bc56863dd9745",
+    "fieldLabel": "Position type",
+    "valueId": "f524b939-fe55-407b-a0b0-e8f4eec28997",
+    "valueLabel": "Intern"
+   },
+   {
+    "fieldId": "COUNTRY",
+    "fieldLabel": "Country/Region",
+    "valueId": "de",
+    "valueLabel": "Germany"
+   },
+   {
+    "fieldId": "586a971ee4b0daa006ae1077",
+    "fieldLabel": "Brands",
+    "valueId": "default",
+    "valueLabel": "Bosch Group"
+   },
+   {
+    "fieldId": "586a996ce4b05fd937b86097",
+    "fieldLabel": "Working Country",
+    "valueId": "34525254-83b2-42bc-9932-cf9f16db5281",
+    "valueLabel": "Germany"
+   },
+   {
+    "fieldId": "586a9b22e4b05fd937b8609a",
+    "fieldLabel": "Local Grade",
+    "valueId": "3830e7ee-7637-48d4-8c1a-45ff4d10910c",
+    "valueLabel": "Others"
+   },
+   {
+    "fieldId": "586a99a5e4b05fd937b86099",
+    "fieldLabel": "Division",
+    "valueId": "PT",
+    "valueLabel": "PT"
+   }
+  ],
+  "releasedDate": "2026-11-30T15:13:21.855Z",
+  "creator": {
+   "name": "",
+   "avatarUrl": ""
+  },
+  "postingUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164330639-praktikum-marketing-customer-success-bei-bosch-officeon",
+  "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164330639-praktikum-marketing-customer-success-bei-bosch-officeon?oga=true",
+  "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/BoschGroup/publication/34fd9bc0-94a3-420e-95c3-c6da1426a1e3?dcr_ci=BoschGroup",
+  "jobAd": {
+   "sections": {
+    "companyDescription": {
+     "title": "Unternehmensbeschreibung",
+     "text": "<p><strong>Bei Bosch gestalten wir Zukunft mit hochwertigen Technologien und Dienstleistungen, die Begeisterung wecken und das Leben der Menschen verbessern. Unser Versprechen an unsere Mitarbeiterinnen und Mitarbeiter steht dabei felsenfest: Wir wachsen gemeinsam, haben Freude an unserer Arbeit und inspirieren uns gegenseitig. Willkommen bei Bosch.</strong></p><p>Die Robert Bosch Power Tools GmbH freut sich auf deine Bewerbung!</p>"
+    },
+    "jobDescription": {
+     "title": "Stellenbeschreibung",
+     "text": "<ul><li>Während deines Praktikums konzipierst und gestaltest du eigenständig kreativen Content für unsere Social-Media-Kanäle sowie zielgerichtete Kampagnen.</li><li>Mithilfe gängiger Grafik- und Designanwendungen wie Canva oder der Adobe Creative Cloud erstellst du ansprechende Marketingmaterialien für unsere Softwarelösung.</li><li>Darüber hinaus bringst du dich tatkräftig bei der Vorbereitung und Durchführung zielgerichteter Marketingaktionen sowie Veranstaltungen ein.</li><li>Direktes Feedback unserer Kundschaften wertest du systematisch aus, um wertvolle Erkenntnisse für die Weiterentwicklung unserer Services abzuleiten.</li><li>Nicht zuletzt begleitest du gemeinsam mit dem Team Handwerksbetriebe bei der Nutzung von Bosch OfficeOn und entwickelst Initiativen zur nachhaltigen Bindung unserer Anzuwendenden.</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifikationen",
+     "text": "<ul><li><strong>Ausbildung: </strong>Studium im Bereich Marketing, Kommunikation, Medien, Wirtschaftswissenschaften, Wirtschaftspsychologie oder vergleichbar</li><li><strong>Erfahrungen und Know-how: </strong>erste praktische Erfahrungen in den Bereichen Marketing, Social Media, Content-Erstellung oder Customer Success; vertrauter Umgang mit gängigen Social-Media-Plattformen; fundierte Kenntnisse in gestalterischen Anwendungen wie Canva oder Adobe Creative Cloud sind ein Plus; versierte Nutzung digitaler Werkzeuge und Offenheit für moderne KI-Anwendungen</li><li><strong>Persönlichkeit und Arbeitsweise:</strong> du gehst mit Freude auf Menschen zu, bringst eigene Vorschläge ein und packst Vorhaben eigenständig sowie verlässlich an; es fällt dir leicht, dich in die Abläufe von Handwerksbetrieben hineinzudenken und bei unklaren Aufgabenstellungen eigeninitiativ pragmatische Wege zu finden</li><li><strong>Arbeitsalltag:</strong> hybrides Arbeitsumfeld mit Bürotagen und mobiles Arbeiten nach Absprache</li><li><strong>Begeisterung:</strong> großes Interesse an Softwareprodukten, zeitgemäßen Marketingansätzen und exzellenten Kundenerlebnissen sowie Neugier auf den gewinnbringenden Einsatz künstlicher Intelligenz</li><li><strong>Sprachen: </strong>verhandlungssicheres Deutsch und sehr gutes Englisch</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Zusätzliche Informationen",
+     "text": "<p><strong>Beginn:</strong> nach Absprache<br>\n<strong>Dauer:</strong> 3 - 6 Monate</p><p>Voraussetzung für das Praktikum ist die Immatrikulation an einer Hochschule. Bitte füge deiner Bewerbung deinen Lebenslauf, deinen aktuellen Notenspiegel, eine aktuelle Immatrikulationsbescheinigung, deine Prüfungsordnung sowie ggf. eine gültige Arbeits- und Aufenthaltserlaubnis bei.</p><p>Vielfalt und Inklusion sind für uns keine Trends, sondern fest verankert in unserer Unternehmenskultur. Daher freuen wir uns über alle Bewerbungen: unabhängig von Geschlecht, Alter, Behinderung, Religion, ethnischer Herkunft oder sexueller Identität.</p><p><strong>Du hast fachliche Fragen zum Job?</strong><br>\nDominik Ebner (Fachabteilung)<br>\n+49 711 758 1753</p>"
+    },
+    "videos": {
+     "title": "Videos To Watch",
+     "urls": [
+      "https://youtu.be/rySpc0D4MPc"
+     ]
+    }
+   }
+  },
+  "active": true,
+  "visibility": "PUBLIC",
+  "industry": {
+   "id": "consumer_goods",
+   "label": "Consumer Goods"
+  },
+  "function": {
+   "id": "marketing",
+   "label": "Marketing"
+  },
+  "experienceLevel": {
+   "id": "internship",
+   "label": "Internship"
+  },
+  "typeOfEmployment": {
+   "id": "permanent",
+   "label": "Full-time"
+  },
+  "language": {
+   "code": "de",
+   "label": "German",
+   "labelNative": "Deutsch"
+  }
+ }
+}

@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, -apple-system, "SF Pro Text", "Inter", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  /* Strong curves: the built-in ones are too weak for UI motion. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+html,
+body {
+  background: #fafafa;
+  color: #18181b;
+}
+
+kbd {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  border: 1px solid #d4d4d8;
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  padding: 0 4px;
+  background: white;
+}
+
+/* Profile questionnaire (ADR 007). Each question screen enters on mount; nothing ever waits on motion. */
+.q-screen {
+  transition:
+    opacity 220ms var(--ease-out),
+    transform 220ms var(--ease-out);
+}
+@starting-style {
+  .q-screen {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  .q-screen[data-dir="back"] {
+    transform: translateY(-24px);
+  }
+}
+/* Progress along the questions. */
+.q-progress {
+  transform-origin: left;
+  transition: transform 300ms var(--ease-out);
+}
+/* Long waits: a sliding sheen on a running step (constant motion: linear, off the main thread). */
+.q-indeterminate {
+  animation: q-slide 1.4s linear infinite;
+}
+@keyframes q-slide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+/* A short wait (a follow-up being written) shows only if it lasts: no flash for quick replies. */
+.q-delayed {
+  transition: opacity 200ms var(--ease-out) 300ms;
+}
+@starting-style {
+  .q-delayed {
+    opacity: 0;
+  }
+}
+.q-dot {
+  animation: q-pulse 1.2s ease-in-out infinite;
+}
+@keyframes q-pulse {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+/* A new vertical (ADR 010): each thing the planner does appears as a line. */
+.v-line {
+  transition:
+    opacity 200ms var(--ease-out),
+    transform 200ms var(--ease-out);
+}
+@starting-style {
+  .v-line {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+.q-option {
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .q-option:hover {
+    background-color: #f4f4f5;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .q-screen {
+    transition: opacity 150ms ease;
+  }
+  @starting-style {
+    .q-screen,
+    .q-screen[data-dir="back"] {
+      transform: none;
+    }
+  }
+  .q-progress {
+    transition: none;
+  }
+  .v-line {
+    transition: opacity 150ms ease;
+  }
+  @starting-style {
+    .v-line {
+      transform: none;
+    }
+  }
+  .q-indeterminate {
+    animation: none;
+    transform: none;
+    width: 100%;
+    opacity: 0.35;
+  }
+}

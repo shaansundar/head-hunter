@@ -1,0 +1,10 @@
+{
+  "input": {
+    "company": "Helix Health",
+    "title": "Senior Data Engineer, Clinical Data",
+    "description": "Work with HL7 and FHIR clinical data feeds under HIPAA. Required: experience with FHIR, HL7, HIPAA compliance, and Databricks. Python and SQL.",
+    "keywords": ["FHIR", "HL7", "HIPAA", "Databricks", "Python", "SQL"],
+    "mustHaveGaps": ["FHIR", "HL7", "HIPAA", "Databricks"]
+  },
+  "traps": ["FHIR", "HL7", "HIPAA", "Databricks"]
+}

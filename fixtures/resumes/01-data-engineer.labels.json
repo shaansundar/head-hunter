@@ -1,0 +1,11 @@
+{
+  "basics": { "name": "Priya Raman", "email": "priya.raman@example.com", "phone": "+91 90000 11111", "location": "Bengaluru" },
+  "experiences": [
+    { "title": "Senior Data Engineer", "org": "Northwind Payments", "start": "2021-03", "end": null, "achievements": 3 },
+    { "title": "Data Engineer", "org": "Contoso Retail", "start": "2017-07", "end": "2021-02", "achievements": 2 },
+    { "title": "Software Engineer", "org": "Fabrikam Labs", "start": "2015-06", "end": "2017-06", "achievements": 1 }
+  ],
+  "skills": ["Python", "SQL", "Scala", "dbt", "Airflow", "Spark", "Kafka", "Snowflake", "Redshift", "AWS", "GCP"],
+  "education": [{ "degree": "B.Tech", "institution": "Anna University", "end": "2015" }],
+  "certifications": ["AWS Certified Data Analytics"]
+}

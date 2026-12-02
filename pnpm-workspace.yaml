@@ -1,0 +1,10 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+allowBuilds:
+  "@napi-rs/keyring": true
+  esbuild: true
+  sharp: true
+  "@biomejs/biome": true
+  unrs-resolver: true
+  protobufjs: true

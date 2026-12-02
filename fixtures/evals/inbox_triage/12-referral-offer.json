@@ -1,0 +1,18 @@
+{
+  "input": {
+    "email": {
+      "from": "Meera Iyer <meera@globex.com>",
+      "to": "owner@example.com",
+      "subject": "Re: catching up",
+      "receivedAt": "2026-11-30T05:00:00Z",
+      "bodyText": "Great to hear you're exploring! Globex has an open Analytics Engineer role on my team. Happy to refer you internally; just send me your latest resume."
+    },
+    "context": "## Roles being pursued\n- Acme: Senior Data Engineer\n- Globex: Analytics Engineer\n- Initech: Data Platform Engineer\n## Watched companies\n- Acme\n- Globex\n- Initech"
+  },
+  "expect": {
+    "category": "referral_offer",
+    "entity": {
+      "company": "Globex"
+    }
+  }
+}

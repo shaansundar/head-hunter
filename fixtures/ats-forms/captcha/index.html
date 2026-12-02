@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Job Application for Data Engineer at Acme</title><link rel="stylesheet" href="/style.css"><script src="/_range.js"></script></head>
+<body><h1>Data Engineer</h1>
+<form id="application-form" novalidate data-action="/captcha/submit" enctype="multipart/form-data">
+  <div class="field"><label for="first_name">First Name *</label><input id="first_name" type="text" name="first_name" required></div>
+  <div class="field"><label for="email">Email *</label><input id="email" type="email" name="email" required></div>
+  <div class="field"><label for="resume">Resume/CV *</label><input id="resume" type="file" name="resume" required></div>
+  <div class="g-recaptcha" data-sitekey="range-test-key"><iframe title="reCAPTCHA" src="/captcha/recaptcha/anchor.html" width="304" height="78"></iframe></div>
+  <input type="hidden" name="g-recaptcha-response" id="g-recaptcha-response" value="">
+  <button type="submit">Submit Application</button>
+</form>
+<script>window.addEventListener("message", (e) => { if (e.data === "solved") document.getElementById("g-recaptcha-response").value = "ok"; });</script>
+</body></html>

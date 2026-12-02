@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Senior Data Engineer - Acme Careers</title><link rel="stylesheet" href="/style.css"><script src="/_range.js"></script></head>
+<body>
+<h2 data-automation-id="jobPostingHeader">Senior Data Engineer</h2>
+<div id="progress" data-automation-id="progressBar"></div>
+
+<section class="step active" id="step-account" data-step="0">
+  <h3>Create Account</h3>
+  <form id="account-form">
+    <div class="field"><label for="acc-email">Email Address *</label><input id="acc-email" type="email" name="email" required></div>
+    <div class="field"><label for="acc-pass">Password *</label><input id="acc-pass" type="password" name="password" required></div>
+    <div class="field"><label for="acc-pass2">Verify New Password *</label><input id="acc-pass2" type="password" name="password2" required></div>
+    <div class="field"><label class="choice"><input type="checkbox" id="acc-terms" name="terms" required> I agree to the candidate privacy terms</label></div>
+    <button type="button" id="create-account">Create Account</button>
+  </form>
+  <p>Already have an account? <button type="button" class="secondary" id="go-signin">Sign In</button></p>
+</section>
+
+<section class="step" id="step-signin" data-step="8">
+  <h3>Sign In</h3>
+  <div class="field"><label for="si-email">Email Address *</label><input id="si-email" type="email" name="si_email" required></div>
+  <div class="field"><label for="si-pass">Password *</label><input id="si-pass" type="password" name="si_password" required></div>
+  <button type="button" id="do-signin">Sign In</button>
+</section>
+
+<section class="step" id="step-verify" data-step="1">
+  <h3>Verify your email</h3>
+  <p>We sent a verification code to your email address.</p>
+  <div class="field"><label for="otp">Verification Code *</label><input id="otp" type="text" name="code" required></div>
+  <button type="button" id="verify-code">Verify</button>
+</section>
+
+<form id="wd-form" novalidate data-action="/workday/submit" enctype="multipart/form-data">
+<section class="step" id="step-info" data-step="2">
+  <h3>My Information</h3>
+  <div class="field"><label for="legalNameSection_firstName">Given Name(s) *</label><input id="legalNameSection_firstName" type="text" name="firstName" required></div>
+  <div class="field"><label for="legalNameSection_lastName">Family Name *</label><input id="legalNameSection_lastName" type="text" name="lastName" required></div>
+  <div class="field"><label for="addressSection_city">City *</label><input id="addressSection_city" type="text" name="city" required></div>
+  <div class="field"><label for="phone-number">Phone Number *</label><input id="phone-number" type="tel" name="phone" required></div>
+  <div class="field"><label for="source">How Did You Hear About Us? *</label><select id="source" name="source" required><option value="">Select One</option><option>Company Website</option><option>LinkedIn</option><option>Referral</option><option>Job Board</option></select></div>
+  <button type="button" class="next">Save and Continue</button>
+</section>
+
+<section class="step" id="step-experience" data-step="3">
+  <h3>My Experience</h3>
+  <div class="field"><label for="resume-upload">Upload Resume *</label><input id="resume-upload" type="file" name="resume" required><span class="filename" data-filename></span></div>
+  <div id="parsed" hidden>
+    <p class="note">We parsed your resume. Please review and correct.</p>
+    <div class="field"><label for="wx-title">Job Title *</label><input id="wx-title" type="text" name="workExperience1_jobTitle" required></div>
+    <div class="field"><label for="wx-company">Company *</label><input id="wx-company" type="text" name="workExperience1_company" required></div>
+    <div class="field"><label for="wx-from">From (MM/YYYY) *</label><input id="wx-from" type="text" name="workExperience1_from" required></div>
+    <div class="field"><label class="choice"><input type="checkbox" name="workExperience1_current" id="wx-current"> I currently work here</label></div>
+  </div>
+  <button type="button" class="next">Save and Continue</button>
+</section>
+
+<section class="step" id="step-questions" data-step="4">
+  <h3>Application Questions</h3>
+  <div class="field"><label for="q-auth">Are you legally authorized to work in the country where this job is located? *</label><select id="q-auth" name="q_authorized" required><option value="">Select One</option><option>Yes</option><option>No</option></select></div>
+  <div class="field"><label for="q-notice">What is your notice period? *</label><input id="q-notice" type="text" name="q_notice" required></div>
+  <button type="button" class="next">Save and Continue</button>
+</section>
+
+<section class="step" id="step-disclosures" data-step="5">
+  <h3>Voluntary Disclosures</h3>
+  <div class="field"><label for="d-gender">Gender</label><select id="d-gender" name="gender"><option value="">Select One</option><option>Male</option><option>Female</option><option>I do not wish to answer</option></select></div>
+  <div class="field"><label class="choice"><input type="checkbox" name="terms_agree" id="d-terms" required> I have read and consent to the terms and conditions *</label></div>
+  <button type="button" class="next">Save and Continue</button>
+</section>
+
+<section class="step" id="step-review" data-step="6">
+  <h3>Review</h3>
+  <div id="review-summary"></div>
+  <button type="submit" data-automation-id="bottom-navigation-next-button">Submit</button>
+</section>
+</form>
+
+<section class="step" id="step-done" data-step="7"><h2>Application Submitted</h2><p>Your application has been submitted. You can track its status in your candidate home.</p></section>
+
+<script>
+(() => {
+  var steps = Array.from(document.querySelectorAll(".step"));
+  var email = "";
+  function show(i) {
+    steps.forEach((s) => { s.classList.toggle("active", Number(s.dataset.step) === i); });
+    document.getElementById("progress").textContent = i === 8 ? "Sign in" : "Step " + (i + 1) + " of 8";
+    window.scrollTo(0, 0);
+  }
+  function post(url, data) {
+    var fd = new FormData(); Object.keys(data).forEach((k) => { fd.append(k, data[k]); });
+    return fetch(url, { method: "POST", body: fd }).then((r) => r.json().then((j) => ({ ok: r.ok, j: j })));
+  }
+  function err(section, msg) {
+    var old = section.querySelector(".field-error"); if (old) old.remove();
+    var e = document.createElement("div"); e.className = "field-error"; e.setAttribute("role", "alert"); e.textContent = msg; section.appendChild(e);
+  }
+  document.getElementById("create-account").addEventListener("click", () => {
+    var s = document.getElementById("step-account");
+    if (!document.getElementById("acc-terms").checked) return err(s, "You must agree to the terms.");
+    email = document.getElementById("acc-email").value;
+    post("/workday/account/create", { email: email, password: document.getElementById("acc-pass").value, password2: document.getElementById("acc-pass2").value })
+      .then((r) => { if (!r.ok) return err(s, r.j.error); show(1); });
+  });
+  document.getElementById("go-signin").addEventListener("click", () => { show(8); });
+  document.getElementById("do-signin").addEventListener("click", () => {
+    var s = document.getElementById("step-signin");
+    email = document.getElementById("si-email").value;
+    post("/workday/account/signin", { email: email, password: document.getElementById("si-pass").value })
+      .then((r) => { if (!r.ok) return err(s, r.j.error); show(2); });
+  });
+  document.getElementById("verify-code").addEventListener("click", () => {
+    var s = document.getElementById("step-verify");
+    post("/workday/account/verify", { email: email, code: document.getElementById("otp").value })
+      .then((r) => { if (!r.ok) return err(s, r.j.error); show(2); });
+  });
+  document.getElementById("resume-upload").addEventListener("change", (e) => {
+    document.querySelector("[data-filename]").textContent = e.target.files[0] ? e.target.files[0].name : "";
+    // Simulated resume parsing, with the typical mistakes to correct.
+    document.getElementById("parsed").hidden = false;
+    document.getElementById("wx-title").value = "Senoir Data Enginer";
+    document.getElementById("wx-company").value = "Northwind Payments";
+    document.getElementById("wx-from").value = "03/2012";
+  });
+  document.querySelectorAll(".next").forEach((b) => {
+    b.addEventListener("click", () => {
+      var section = b.closest(".step");
+      var missing = Array.from(section.querySelectorAll("[required]")).filter((el) => el.type === "file" ? !el.files.length : el.type === "checkbox" ? !el.checked : !String(el.value).trim());
+      section.querySelectorAll(".field-error").forEach((e) => { e.remove(); });
+      if (missing.length) { missing.forEach((m) => { m.setAttribute("aria-invalid", "true"); }); return err(section, "Errors found: " + missing.length + " required field(s) are empty."); }
+      var i = Number(section.dataset.step) + 1;
+      if (i === 6) document.getElementById("review-summary").textContent = "Name: " + document.getElementById("legalNameSection_firstName").value + " " + document.getElementById("legalNameSection_lastName").value + " · Title: " + document.getElementById("wx-title").value;
+      show(i);
+    });
+  });
+  document.getElementById("wd-form").addEventListener("submit", (ev) => {
+    ev.preventDefault(); ev.stopImmediatePropagation();
+    window.hhRangeSubmit(ev.target, {}).then((ok) => { if (ok) show(7); });
+  }, true);
+})();
+</script>
+</body></html>

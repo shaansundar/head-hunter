@@ -1,0 +1,8 @@
+name = "ats-plain"
+label = "ATS plain"
+description = "Single column, one sans font, standard headings, no color. Safe for every ATS parser."
+ats_safe = true
+font_size = 10.5
+min_font_size = 10.5
+leading = 0.62
+margin = 0.75

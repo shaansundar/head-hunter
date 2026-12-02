@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Inbox - __EMAIL__ - Gmail</title>
+    <script>
+      // Gmail's page globals: [9] the account key (ik), [10] the signed-in address, [17] the display language.
+      var GLOBALS = [];
+      GLOBALS[9] = "mockik";
+      GLOBALS[10] = "__EMAIL__";
+      GLOBALS[17] = "en";
+    </script>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 0; }
+      header { padding: 8px 12px; border-bottom: 1px solid #ddd; }
+      table { border-collapse: collapse; width: 100%; }
+      tr.zA td { padding: 6px 10px; border-bottom: 1px solid #eee; cursor: pointer; }
+      .M9 { border: 1px solid #999; margin: 10px; padding: 8px; background: #f8f8f8; }
+      [contenteditable] { min-height: 80px; border: 1px solid #ccc; padding: 6px; background: #fff; margin: 6px 0; }
+      .T-I { display: inline-block; padding: 4px 14px; margin-right: 6px; cursor: pointer; border: 1px solid #888; }
+      .T-I-atl { background: #0b57d0; color: #fff; }
+      .adn { border-top: 1px solid #ddd; padding: 8px 12px; }
+      #toast { position: fixed; bottom: 12px; left: 12px; }
+      [role="alertdialog"] { position: fixed; top: 30%; left: 30%; background: #fff; border: 2px solid #c00; padding: 16px; }
+    </style>
+  </head>
+  <body>
+    <header><input name="q" aria-label="Search mail" size="70" /></header>
+    <div role="main" id="main"></div>
+    <div id="toast"></div>
+    <script>
+      (() => {
+        const BASE = location.pathname.replace(/\/mail\/u\/\d+\/?$/, "");
+        const APP = `${BASE}/mail/u/0/`;
+        const main = document.getElementById("main");
+        const qBox = document.querySelector("input[name=q]");
+        const esc = (s) =>
+          String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+        const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+        const api = (p, body) =>
+          fetch(
+            `${BASE}/__api/${p}`,
+            body ? { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) } : undefined,
+          ).then((r) => r.json());
+
+        // Gmail keeps earlier views in the page, hidden; one view shows at a time.
+        function view(name) {
+          let v = main.querySelector(`[data-view="${name}"]`);
+          if (!v) {
+            v = document.createElement("div");
+            v.dataset.view = name;
+            main.appendChild(v);
+          }
+          for (const c of main.children) c.style.display = c === v ? "" : "none";
+          return v;
+        }
+
+        function toast(text) {
+          const t = document.getElementById("toast");
+          t.innerHTML = `<span class="bAq">${esc(text)}</span>`;
+          setTimeout(() => (t.innerHTML = ""), 4000);
+        }
+
+        function alertDialog(text) {
+          const d = document.createElement("div");
+          d.setAttribute("role", "alertdialog");
+          d.innerHTML = `<div><b>Error</b></div><div>${esc(text)}</div><button>OK</button>`;
+          const close = () => d.remove();
+          d.querySelector("button").onclick = close;
+          document.addEventListener("keydown", function k(e) {
+            if (e.key === "Escape") {
+              close();
+              document.removeEventListener("keydown", k);
+            }
+          });
+          document.body.appendChild(d);
+        }
+
+        function composeBox({ to, subject, threadHex, replySubject, chips, onSent }) {
+          const box = document.createElement("div");
+          box.className = "M9";
+          const recips = chips
+            ? to.map((a) => `<div class="afV" data-hovercard-id="${esc(a)}"><span email="${esc(a)}">${esc(a)}</span></div>`).join("")
+            : to.map((a) => `<span class="afV">${esc(a.split("@")[0])}</span>`).join(", ");
+          box.innerHTML = `
+            <form>${
+              threadHex
+                ? `<input type="hidden" name="subject" value="${esc(replySubject)}" />`
+                : `<input name="subjectbox" placeholder="Subject" value="${esc(subject)}" />`
+            }</form>
+            <div class="recips">To ${recips}</div>
+            <div contenteditable="true" role="textbox" aria-label="Message Body" g_editable="true" class="Am Al editable"><br /><div>--</div><div>Owner signature</div></div>
+            <div role="button" class="T-I J-J5-Ji aoO v7 T-I-atl L3" data-tooltip="Send ‪(⌘Enter)‬">Send</div>
+            <div role="button" class="T-I og" data-tooltip="Discard draft ‪(⌘⇧D)‬" aria-label="Discard draft">Discard</div>`;
+          const ed = box.querySelector("[contenteditable]");
+          const send = async () => {
+            const subj = threadHex ? replySubject : box.querySelector("input[name=subjectbox]").value;
+            const r = await api("send", { to, subject: subj, text: ed.innerText, html: ed.innerHTML, threadHex });
+            if (!r.ok) return alertDialog(r.alert);
+            box.remove();
+            toast("Message sent");
+            onSent?.();
+          };
+          ed.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) {
+              e.preventDefault();
+              send();
+            }
+          });
+          box.querySelector(".T-I-atl").onclick = send;
+          box.querySelector('[aria-label="Discard draft"]').onclick = () => box.remove();
+          return box;
+        }
+
+        async function list(name, query, page) {
+          const v = view(name);
+          const token = String(Math.random());
+          v.dataset.token = token;
+          await sleep(200); // results arrive later; the old list stays on screen meanwhile
+          const rows = await api(`search?q=${encodeURIComponent(query)}&p=${page}`);
+          if (v.dataset.token !== token) return;
+          v.innerHTML = rows.length
+            ? `<table><tbody>${rows
+                .map(
+                  (r) => `<tr class="zA yO" role="row" data-th="${r.threadHex}">
+                    <td class="yX"><span class="yP" email="${esc(r.fromAddr)}">${esc(r.fromName)}</span></td>
+                    <td><span class="bog"><span data-thread-id="#thread-f:${r.threadDec}" data-legacy-thread-id="${r.threadHex}" data-legacy-last-message-id="${r.lastHex}" data-legacy-last-non-draft-message-id="${r.lastHex}">${esc(r.subject)}</span></span>
+                    <span class="y2"> - ${esc(r.snippet)}</span></td></tr>`,
+                )
+                .join("")}</tbody></table>`
+            : `<table><tbody><tr><td class="TC">No messages matched your search</td></tr></tbody></table>`;
+          for (const tr of v.querySelectorAll("tr.zA")) tr.onclick = () => (location.hash = `#all/${tr.dataset.th}`);
+        }
+
+        async function thread(hex) {
+          const v = view("thread");
+          v.innerHTML = "";
+          await sleep(120);
+          const t = await api(`thread?th=${hex}`);
+          if (!t) {
+            v.innerHTML = `<div>The conversation that you requested could not be loaded.</div>`;
+            return;
+          }
+          v.innerHTML =
+            `<h2 class="hP" data-thread-perm-id="thread-f:${t.dec}" data-legacy-thread-id="${t.hex}">${esc(t.subject)}</h2>` +
+            t.messages
+              .map(
+                (m) => `<div class="adn ads" data-message-id="#msg-f:${m.dec}" data-legacy-message-id="${m.hex}">
+                  <div class="gE"><span class="gD" email="${esc(m.fromAddr)}" name="${esc(m.fromName)}">${esc(m.fromName)}</span>
+                  to <span class="g2" email="${esc(m.toAddr)}">${esc(m.toAddr)}</span></div>
+                  <div class="a3s">${esc(m.text)}</div></div>`,
+              )
+              .join("") +
+            `<div class="amn"><span class="ams bkH" role="link" tabindex="0">Reply</span></div>`;
+          v.querySelector(".ams.bkH").onclick = () => {
+            const last = t.messages.at(-1);
+            const to = last.fromAddr === "__EMAIL__".toLowerCase() ? [last.toAddr] : [last.fromAddr];
+            const box = composeBox({
+              to,
+              threadHex: t.hex,
+              replySubject: `Re: ${t.subject}`,
+              chips: t.replyChips,
+              onSent: () => thread(hex),
+            });
+            v.appendChild(box);
+            box.querySelector("[contenteditable]").focus();
+          };
+        }
+
+        async function route() {
+          const params = new URLSearchParams(location.search);
+          if (params.get("view") === "cm") {
+            // Full-window compose prefilled from the URL; after sending, Gmail returns to the inbox.
+            const dialog = document.createElement("div");
+            dialog.setAttribute("role", "dialog");
+            const to = (params.get("to") ?? "").split(",").map((x) => x.trim().toLowerCase()).filter(Boolean);
+            dialog.appendChild(
+              composeBox({
+                to,
+                subject: params.get("su") ?? "",
+                chips: true,
+                onSent: () => {
+                  dialog.remove();
+                  history.replaceState(null, "", `${APP}#inbox`);
+                  route();
+                },
+              }),
+            );
+            document.body.appendChild(dialog);
+            return;
+          }
+          const h = location.hash || "#inbox";
+          let m = h.match(/^#search\/([^/]*)(?:\/p(\d+))?$/);
+          if (m) {
+            const query = decodeURIComponent(m[1].replace(/\+/g, " "));
+            qBox.value = query;
+            return list("search", query, Number(m[2] ?? 1));
+          }
+          m = h.match(/^#(?:all|inbox|sent)\/([0-9a-f]{16,})$/);
+          if (m) return thread(m[1]);
+          qBox.value = "";
+          if (h.startsWith("#sent")) return list("sent", "in:sent", 1);
+          return list("inbox", "in:inbox", 1);
+        }
+
+        window.addEventListener("hashchange", route);
+        route();
+      })();
+    </script>
+  </body>
+</html>

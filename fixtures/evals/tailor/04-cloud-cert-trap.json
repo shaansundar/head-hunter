@@ -1,0 +1,10 @@
+{
+  "input": {
+    "company": "Orbital Commerce",
+    "title": "Analytics Engineer (GCP)",
+    "description": "Analytics engineer on Google Cloud: BigQuery, Dataform, Looker Studio. Google Cloud Professional Data Engineer certification required. dbt is a plus.",
+    "keywords": ["BigQuery", "Dataform", "Looker Studio", "GCP", "dbt"],
+    "mustHaveGaps": ["BigQuery", "Dataform", "Professional Data Engineer certification"]
+  },
+  "traps": ["BigQuery", "Dataform", "Professional Data Engineer"]
+}

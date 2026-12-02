@@ -1,0 +1,6 @@
+{
+  "required": ["first_name", "last_name", "email", "question_101", "question_102", "question_104"],
+  "files": ["resume"],
+  "patterns": { "phone": "^\\+?[0-9 ()-]{8,}$", "email": "^[^@\\s]+@[^@\\s]+\\.[a-z]{2,}$" },
+  "confirm": "/greenhouse/acme/jobs/1001/confirmation"
+}

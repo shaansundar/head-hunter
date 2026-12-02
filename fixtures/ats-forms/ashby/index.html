@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Software Engineer, Data @ Acme</title><link rel="stylesheet" href="/style.css"><script src="/_range.js"></script></head>
+<body>
+<h1>Software Engineer, Data</h1>
+<form id="ashby-form" novalidate data-action="/ashby/submit" data-inline-success="Thanks for applying!" enctype="multipart/form-data">
+  <div class="field"><label for="f-name">Legal Name *</label><input id="f-name" type="text" name="_systemfield_name" required></div>
+  <div class="field"><label for="f-email">Email *</label><input id="f-email" type="email" name="_systemfield_email" required></div>
+  <div class="field"><label for="f-phone">Phone *</label><input id="f-phone" type="tel" name="4b71793a-phone" required></div>
+  <div class="field"><label for="f-resume">Resume *</label><input id="f-resume" type="file" name="_systemfield_resume" required><span class="filename" data-filename></span></div>
+  <div class="field"><label for="f-li">LinkedIn Profile *</label><input id="f-li" type="text" name="dc915b3a-linkedin" required></div>
+  <div class="field" data-field="3080cfba-sql"><label id="l-sql">Do you have a minimum of 5 years of experience writing production SQL? *</label>
+    <div class="yesno" role="group" aria-labelledby="l-sql">
+      <button type="button" aria-pressed="false" data-value="true">Yes</button><button type="button" aria-pressed="false" data-value="false">No</button>
+    </div>
+    <input type="hidden" name="3080cfba-sql" value="">
+  </div>
+  <div class="field"><label for="f-model">Describe a data model you designed and the decisions behind it. *</label><textarea id="f-model" name="0086e069-model" required></textarea></div>
+  <button type="submit">Submit Application</button>
+</form>
+<script>
+document.querySelectorAll(".yesno").forEach((g) => {
+  g.addEventListener("click", (e) => {
+    var b = e.target.closest("button"); if (!b) return;
+    g.querySelectorAll("button").forEach((x) => { x.setAttribute("aria-pressed", String(x === b)); });
+    g.parentElement.querySelector("input[type=hidden]").value = b.getAttribute("data-value");
+  });
+});
+document.getElementById("f-resume").addEventListener("change", (e) => {
+  document.querySelector("[data-filename]").textContent = e.target.files[0] ? e.target.files[0].name : "";
+});
+</script>
+</body></html>

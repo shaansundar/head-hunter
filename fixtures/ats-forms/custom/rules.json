@@ -1,0 +1,6 @@
+{
+  "required": ["fullname", "contact", "mobile", "notice", "story", "privacy"],
+  "files": ["cv"],
+  "patterns": { "notice": "^[0-9]{1,3}$" },
+  "confirm": "/custom/careers/thanks"
+}

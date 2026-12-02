@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Analytics Engineer | Acme | LinkedIn-like</title><link rel="stylesheet" href="/style.css"><script src="/_range.js"></script>
+<style>.modal{display:none;position:fixed;inset:40px;background:#fff;border:1px solid #999;padding:20px;overflow:auto}.modal.open{display:block}</style></head>
+<body>
+<h1>Analytics Engineer</h1><p>Acme · Bengaluru, Karnataka, India (Hybrid)</p>
+<button type="button" id="easy-apply" class="jobs-apply-button">Easy Apply</button>
+<div class="modal" role="dialog" aria-label="Apply to Acme">
+<form id="ea-form" novalidate data-action="/easyapply/submit" enctype="multipart/form-data">
+  <section class="step active" data-step="0"><h3>Contact info</h3>
+    <div class="field"><label for="ea-first">First name *</label><input id="ea-first" type="text" name="first" required></div>
+    <div class="field"><label for="ea-last">Last name *</label><input id="ea-last" type="text" name="last" required></div>
+    <div class="field"><label for="ea-phone">Mobile phone number *</label><input id="ea-phone" type="tel" name="phone" required></div>
+    <div class="field"><label for="ea-email">Email address *</label><input id="ea-email" type="email" name="email" required></div>
+    <button type="button" class="next" aria-label="Continue to next step">Next</button>
+  </section>
+  <section class="step" data-step="1"><h3>Resume</h3>
+    <div class="field"><label for="ea-resume">Upload resume *</label><input id="ea-resume" type="file" name="resume" required></div>
+    <button type="button" class="next">Next</button>
+  </section>
+  <section class="step" data-step="2"><h3>Additional questions</h3>
+    <div class="field"><label for="ea-notice">What is your notice period? *</label><input id="ea-notice" type="text" name="notice" required></div>
+    <div class="field"><fieldset><legend>Are you comfortable working hybrid from Bengaluru? *</legend>
+      <label class="choice"><input type="radio" name="hybrid" value="Yes" required> Yes</label><label class="choice"><input type="radio" name="hybrid" value="No"> No</label></fieldset></div>
+    <button type="button" class="next">Review</button>
+  </section>
+  <section class="step" data-step="3"><h3>Review your application</h3><button type="submit">Submit application</button></section>
+</form>
+<div class="done step" data-step="4"><h2>Your application was sent to Acme!</h2></div>
+</div>
+<script>
+(() => {
+  var modal = document.querySelector(".modal"), steps = Array.from(document.querySelectorAll(".step"));
+  function show(i) { steps.forEach((s) => { s.classList.toggle("active", Number(s.dataset.step) === i); }); }
+  document.getElementById("easy-apply").onclick = () => { modal.classList.add("open"); };
+  document.querySelectorAll(".next").forEach((b) => { b.onclick = () => {
+    var sec = b.closest(".step"); var miss = Array.from(sec.querySelectorAll("[required]")).filter((el) => el.type === "file" ? !el.files.length : el.type === "radio" ? !sec.querySelector('[name="' + el.name + '"]:checked') : !el.value.trim());
+    sec.querySelectorAll(".field-error").forEach((e) => { e.remove(); });
+    if (miss.length) { var e = document.createElement("div"); e.className = "field-error"; e.setAttribute("role", "alert"); e.textContent = "Please enter a valid answer"; sec.appendChild(e); return; }
+    show(Number(sec.dataset.step) + 1); }; });
+  document.getElementById("ea-form").addEventListener("submit", (ev) => { ev.preventDefault(); ev.stopImmediatePropagation();
+    window.hhRangeSubmit(ev.target, {}).then((ok) => { if (ok) show(4); }); }, true);
+})();
+</script></body></html>

@@ -1,0 +1,22 @@
+KAVYA NAIR — Site Reliability Engineer
+kavya.nair@example.net | +91 97777 33333 | Bengaluru, Karnataka | kavyanair.dev
+
+PROFESSIONAL EXPERIENCE
+
+Adventure Works Cloud | Staff SRE | 04/2020 – present
+  * Brought API availability from 99.5% to 99.95% by introducing SLOs and error budgets across 14 services.
+  * Cut AWS spend by $1.2M per year through rightsizing and spot instances.
+  * Mentored 6 engineers through the on-call program.
+
+Wide World Importers | DevOps Engineer | 01/2017 – 03/2020
+  * Migrated 60 services from VMs to Kubernetes with Helm and Terraform.
+  * Reduced deploy time from 45 minutes to 8 minutes with a GitHub Actions pipeline.
+
+TECHNICAL SKILLS
+Kubernetes, Terraform, Helm, AWS, Prometheus, Grafana, Go, Python, Linux
+
+EDUCATION
+M.Tech, Computer Networks — National Institute of Technology Calicut — 2016
+
+AWARDS
+Engineering Excellence Award, Adventure Works Cloud, 2023

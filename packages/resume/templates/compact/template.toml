@@ -1,0 +1,9 @@
+name = "compact"
+label = "Compact"
+description = "Dense single column in IBM Plex Sans. The only template allowed down to 9.5 pt."
+ats_safe = true
+font_size = 10
+min_font_size = 9.5
+leading = 0.45
+margin = 0.6
+spacing = 0.9

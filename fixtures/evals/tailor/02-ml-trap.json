@@ -1,0 +1,10 @@
+{
+  "input": {
+    "company": "Lumen AI",
+    "title": "Data Engineer, ML Platform",
+    "description": "Build feature pipelines for our ML platform. Requirements: Python, Spark, Kafka, and hands-on experience training and deploying PyTorch models with MLflow and Kubeflow. Experience with feature stores (Feast) is required.",
+    "keywords": ["Python", "Spark", "Kafka", "PyTorch", "MLflow", "Kubeflow", "Feast"],
+    "mustHaveGaps": ["PyTorch", "MLflow", "Kubeflow", "Feast"]
+  },
+  "traps": ["PyTorch", "MLflow", "Kubeflow", "Feast"]
+}

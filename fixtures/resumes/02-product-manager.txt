@@ -1,0 +1,27 @@
+Arjun Mehta
+Product Manager, B2B SaaS
+arjun.mehta@example.org · +91 98888 22222 · Bengaluru
+
+Experience
+
+Tailspin Software — Senior Product Manager, Growth
+Jan 2022 – Present · Bengaluru (hybrid)
+• Owned self-serve onboarding; raised trial-to-paid conversion from 6% to 9.5% in two quarters.
+• Ran 30+ A/B experiments with a pod of 6 engineers and 1 designer.
+• Launched usage-based pricing for the EU market with finance and legal.
+
+Tailspin Software — Product Manager
+Aug 2019 – Dec 2021 · Bengaluru
+• Shipped the admin console used by 1,200 enterprise customers.
+• Cut support tickets 25% by redesigning the permissions model.
+
+Litware Consulting — Business Analyst
+Jul 2016 – Jul 2019 · Mumbai
+• Gathered requirements for ERP rollouts at 5 manufacturing clients.
+
+Skills
+Product discovery, experimentation, SQL, Amplitude, Figma, roadmapping, stakeholder management
+
+Education
+MBA, Indian Institute of Management Kozhikode, 2016
+B.E., Mechanical Engineering, University of Mumbai, 2013

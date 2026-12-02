@@ -1,0 +1,25 @@
+{
+  "name": "@hh/browser",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@hh/core": "workspace:*",
+    "@hh/db": "workspace:*",
+    "@hh/integrations": "workspace:*",
+    "playwright": "1.65.1",
+    "postal-mime": "4.2.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "6.0.3"
+  }
+}

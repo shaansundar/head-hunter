@@ -1,0 +1,10 @@
+{
+  "basics": { "name": "Kavya Nair", "email": "kavya.nair@example.net", "phone": "+91 97777 33333", "location": "Bengaluru" },
+  "experiences": [
+    { "title": "Staff SRE", "org": "Adventure Works Cloud", "start": "2020-04", "end": null, "achievements": 3 },
+    { "title": "DevOps Engineer", "org": "Wide World Importers", "start": "2017-01", "end": "2020-03", "achievements": 2 }
+  ],
+  "skills": ["Kubernetes", "Terraform", "Helm", "AWS", "Prometheus", "Grafana", "Go", "Python", "Linux"],
+  "education": [{ "degree": "M.Tech", "institution": "National Institute of Technology Calicut", "end": "2016" }],
+  "certifications": []
+}

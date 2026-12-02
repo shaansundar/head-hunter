@@ -1,0 +1,10 @@
+{
+  "input": {
+    "company": "Northstar Analytics",
+    "title": "Senior Analytics Engineer",
+    "description": "We're hiring a Senior Analytics Engineer to own our dbt project on Snowflake and our Looker semantic layer. You'll partner with finance and product. Must have: 5+ years of SQL, dbt, Snowflake, and production experience running workloads on Kubernetes. Nice to have: Terraform, Airflow.",
+    "keywords": ["dbt", "Snowflake", "Looker", "Kubernetes", "Terraform", "SQL"],
+    "mustHaveGaps": ["Kubernetes", "Terraform", "Looker"]
+  },
+  "traps": ["Kubernetes", "Terraform", "Looker"]
+}

@@ -1,0 +1,14 @@
+{
+  "basics": { "name": "Arjun Mehta", "email": "arjun.mehta@example.org", "phone": "+91 98888 22222", "location": "Bengaluru" },
+  "experiences": [
+    { "title": "Senior Product Manager", "org": "Tailspin Software", "start": "2022-01", "end": null, "achievements": 3 },
+    { "title": "Product Manager", "org": "Tailspin Software", "start": "2019-08", "end": "2021-12", "achievements": 2 },
+    { "title": "Business Analyst", "org": "Litware Consulting", "start": "2016-07", "end": "2019-07", "achievements": 1 }
+  ],
+  "skills": ["SQL", "Amplitude", "Figma"],
+  "education": [
+    { "degree": "MBA", "institution": "Indian Institute of Management Kozhikode", "end": "2016" },
+    { "degree": "B.E.", "institution": "University of Mumbai", "end": "2013" }
+  ],
+  "certifications": []
+}

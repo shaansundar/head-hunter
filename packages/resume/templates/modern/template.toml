@@ -1,0 +1,8 @@
+name = "modern"
+label = "Modern"
+description = "Single column with an accent color and small-caps section labels."
+ats_safe = true
+font_size = 10.5
+min_font_size = 10
+leading = 0.58
+margin = 0.7

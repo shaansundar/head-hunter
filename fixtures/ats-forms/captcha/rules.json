@@ -1,0 +1,6 @@
+{
+  "required": ["first_name", "email", "g-recaptcha-response"],
+  "files": ["resume"],
+  "patterns": {},
+  "confirm": "/captcha/acme/jobs/1002/confirmation"
+}

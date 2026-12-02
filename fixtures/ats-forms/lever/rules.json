@@ -1,0 +1,6 @@
+{
+  "required": ["name", "email", "cards[c1][field0]"],
+  "files": ["resume"],
+  "patterns": { "email": "^[^@\\s]+@[^@\\s]+\\.[a-z]{2,}$" },
+  "confirm": "/lever/acme/2a55d6c9-0000-4000-8000-000000000001/thanks"
+}

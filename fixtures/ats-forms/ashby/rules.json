@@ -1,0 +1,13 @@
+{
+  "required": [
+    "_systemfield_name",
+    "_systemfield_email",
+    "4b71793a-phone",
+    "dc915b3a-linkedin",
+    "3080cfba-sql",
+    "0086e069-model"
+  ],
+  "files": ["_systemfield_resume"],
+  "patterns": {},
+  "confirm": ""
+}

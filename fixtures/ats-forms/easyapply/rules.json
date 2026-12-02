@@ -1,0 +1,6 @@
+{
+  "required": ["first", "last", "phone", "email", "notice", "hybrid"],
+  "files": ["resume"],
+  "patterns": {},
+  "confirm": ""
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@hh/llm",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./testing/mock-anthropic": "./src/testing/mock-anthropic.ts",
+    "./*": "./src/*.ts",
+    "./testing/fake-claude-code": "./src/testing/fake-claude-code.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.332",
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@hh/core": "workspace:*",
+    "@hh/db": "workspace:*",
+    "@hh/integrations": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "6.0.3"
+  }
+}

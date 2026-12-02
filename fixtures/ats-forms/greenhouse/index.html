@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Job Application for Senior Analytics Engineer at Acme</title><link rel="stylesheet" href="/style.css"><script src="/_range.js"></script></head>
+<body>
+<header><h1>Senior Analytics Engineer</h1><p>Acme · Remote (India)</p></header>
+<section id="content"><p>Own our dbt project on Snowflake and the semantic layer used by finance and product.</p></section>
+<h2>Apply for this job</h2>
+<form id="application-form" novalidate data-action="/greenhouse/submit" enctype="multipart/form-data">
+  <div class="field"><label for="first_name">First Name *</label><input type="text" id="first_name" name="first_name" required aria-required="true"></div>
+  <div class="field"><label for="last_name">Last Name *</label><input type="text" id="last_name" name="last_name" required aria-required="true"></div>
+  <div class="field"><label for="email">Email *</label><input type="email" id="email" name="email" required aria-required="true"></div>
+  <div class="field"><label for="phone">Phone</label><input type="tel" id="phone" name="phone"></div>
+  <div class="field"><label for="resume">Resume/CV *</label><input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required></div>
+  <div class="field"><label for="cover_letter">Cover Letter</label><input type="file" id="cover_letter" name="cover_letter" accept=".pdf,.doc,.docx"></div>
+  <div class="field"><label for="question_100">LinkedIn Profile</label><input type="text" id="question_100" name="question_100"></div>
+  <div class="field"><label for="question_101">Are you currently based in Bengaluru? *</label>
+    <select id="question_101" name="question_101" required aria-required="true"><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="field"><label for="question_102">Will you now or in the future require sponsorship for a visa? *</label>
+    <select id="question_102" name="question_102" required aria-required="true"><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="field"><label for="question_103">Why do you want to work at Acme?</label><textarea id="question_103" name="question_103"></textarea></div>
+  <div class="field"><label for="question_104">What is your notice period? *</label><input type="text" id="question_104" name="question_104" required aria-required="true"></div>
+  <fieldset><legend>Voluntary Self-Identification</legend>
+    <div class="field"><label for="gender">Gender</label><select id="gender" name="gender"><option value="">Please select</option><option value="1">Male</option><option value="2">Female</option><option value="3">Decline To Self Identify</option></select></div>
+    <div class="field"><label for="veteran_status">VeteranStatus</label><select id="veteran_status" name="veteran_status"><option value="">Please select</option><option value="1">I am not a protected veteran</option><option value="2">I identify as one or more of the classifications of a protected veteran</option><option value="3">I don't wish to answer</option></select></div>
+  </fieldset>
+  <button type="submit" id="submit_app">Submit Application</button>
+</form></body></html>

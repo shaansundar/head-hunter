@@ -1,0 +1,8 @@
+name = "clean"
+label = "Clean"
+description = "Light, airy single column modelled on the owner's own resume: company first with the role beneath, sentence-case underlined headings, no bullet glyphs."
+ats_safe = true
+font_size = 10.5
+min_font_size = 10.5
+leading = 0.65
+margin = 0.75

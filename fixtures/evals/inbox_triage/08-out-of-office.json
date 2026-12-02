@@ -1,0 +1,15 @@
+{
+  "input": {
+    "email": {
+      "from": "Lee Wong <lee@acme.com>",
+      "to": "owner@example.com",
+      "subject": "Automatic reply: Senior Data Engineer",
+      "receivedAt": "2026-11-30T05:00:00Z",
+      "bodyText": "I am out of the office until 9 December with limited access to email. For urgent matters please contact recruiting@acme.com."
+    },
+    "context": "## Roles being pursued\n- Acme: Senior Data Engineer\n- Globex: Analytics Engineer\n- Initech: Data Platform Engineer\n## Watched companies\n- Acme\n- Globex\n- Initech"
+  },
+  "expect": {
+    "category": "out_of_office"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@hh/worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "dev": "tsx watch --clear-screen=false src/main.ts",
+    "start": "tsx src/main.ts"
+  },
+  "dependencies": {
+    "@hh/core": "workspace:*",
+    "@hh/db": "workspace:*",
+    "@hh/llm": "workspace:*",
+    "@hh/agents": "workspace:*",
+    "@hh/resume": "workspace:*",
+    "@hh/sources": "workspace:*",
+    "@hh/integrations": "workspace:*",
+    "@hh/browser": "workspace:*",
+    "pg-boss": "^12.40.0",
+    "grammy": "^1.48.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "6.0.3",
+    "tsx": "^4.23.15"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "input": {
+    "email": {
+      "from": "Workday <noreply@myworkday.com>",
+      "to": "owner@example.com",
+      "subject": "Verify your email address",
+      "receivedAt": "2026-11-30T05:00:00Z",
+      "bodyText": "Your verification code is 482913. This code expires in 15 minutes. If you did not request this, ignore this email."
+    },
+    "context": "## Roles being pursued\n- Acme: Senior Data Engineer\n- Globex: Analytics Engineer\n- Initech: Data Platform Engineer\n## Watched companies\n- Acme\n- Globex\n- Initech"
+  },
+  "expect": {
+    "category": "otp_or_verification",
+    "otpCode": "482913"
+  }
+}

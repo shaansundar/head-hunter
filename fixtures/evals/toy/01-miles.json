@@ -1,0 +1,1 @@
+{ "input": { "question": "What is 3 miles plus 500 metres, in kilometres?" }, "expect": { "answer": 5.328 } }

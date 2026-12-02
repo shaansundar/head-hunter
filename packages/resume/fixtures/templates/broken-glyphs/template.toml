@@ -1,0 +1,7 @@
+name = "broken-glyphs"
+label = "Seeded: broken glyphs"
+ats_safe = false
+font_size = 10.5
+min_font_size = 10
+leading = 0.55
+margin = 0.75

@@ -1,0 +1,16 @@
+{
+  "input": {
+    "email": {
+      "from": "Initech Careers <noreply@successfactors.com>",
+      "to": "owner@example.com",
+      "subject": "Activate your candidate account",
+      "receivedAt": "2026-11-30T05:00:00Z",
+      "bodyText": "Welcome! Please confirm your email to activate your candidate account: https://career5.successfactors.eu/verify?token=Zx81kQ"
+    },
+    "context": "## Roles being pursued\n- Acme: Senior Data Engineer\n- Globex: Analytics Engineer\n- Initech: Data Platform Engineer\n## Watched companies\n- Acme\n- Globex\n- Initech"
+  },
+  "expect": {
+    "category": "otp_or_verification",
+    "verificationLink": "successfactors"
+  }
+}

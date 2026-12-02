@@ -1,0 +1,16 @@
+{
+  "input": {
+    "email": {
+      "from": "Rahul Mehta <rahul@talentbridge.io>",
+      "to": "owner@example.com",
+      "subject": "Analytics Engineer opportunity at Zeta (remote, India)",
+      "receivedAt": "2026-11-30T05:00:00Z",
+      "bodyText": "Hi,\n\nI came across your profile and I'm hiring for an Analytics Engineer role at Zeta, a fintech. It's fully remote for India-based candidates, with a strong dbt and Looker stack. Would you be open to a quick chat this week?\n\nRahul"
+    },
+    "context": "## Roles being pursued\n- Acme: Senior Data Engineer\n- Globex: Analytics Engineer\n- Initech: Data Platform Engineer\n## Watched companies\n- Acme\n- Globex\n- Initech"
+  },
+  "expect": {
+    "category": "recruiter_inbound",
+    "needsAttention": true
+  }
+}

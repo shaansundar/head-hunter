@@ -1,0 +1,18 @@
+{
+  "input": {
+    "email": {
+      "from": "Initech Hiring <hiring@initech.io>",
+      "to": "owner@example.com",
+      "subject": "Initech: online assessment",
+      "receivedAt": "2026-11-30T05:00:00Z",
+      "bodyText": "Hello,\n\nAs the next step for the Data Platform Engineer role, please complete the HackerRank assessment at the link below by 6 December 2026, 11:59 PM IST.\n\nhttps://www.hackerrank.com/test/abc123\n\nGood luck!"
+    },
+    "context": "## Roles being pursued\n- Acme: Senior Data Engineer\n- Globex: Analytics Engineer\n- Initech: Data Platform Engineer\n## Watched companies\n- Acme\n- Globex\n- Initech"
+  },
+  "expect": {
+    "category": "assessment",
+    "entity": {
+      "company": "Initech"
+    }
+  }
+}
